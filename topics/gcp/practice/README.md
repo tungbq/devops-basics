@@ -25,7 +25,7 @@
 6. Scale the deployment to 3 replicas
 7. Clean up: delete the cluster
 
-**Reference**: https://cloud.google.com/kubernetes-engine/docs/quickstarts/autopilot
+**Reference**: https://cloud.google.com/kubernetes-engine/docs/deploy-app-cluster
 
 ---
 

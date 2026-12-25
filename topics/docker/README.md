@@ -46,7 +46,7 @@ For a deeper understanding, refer to the [Docker Architecture documentation](htt
 
 ### Docker Cheatsheet
 
-- Use the [Docker cheatsheet](https://docs.docker.com/get-started/docker_cheatsheet.pdf) as a quick reference guide for Docker commands and functionalities.
+- Use the [Docker CLI reference](https://docs.docker.com/reference/cli/docker/) as a quick reference guide for Docker commands and functionalities.
 
 ### Recommended Books
 

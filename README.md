@@ -246,7 +246,7 @@ We cover a wide range of DevOps topics in our content library, explore them unde
         <td>📖</td>
         <td>Architecture</td>
         <td><a href="./topics/architecture/">architecture</a></td>
-        <td>📖 <a href="https://github.com/tungbq/devops-basic/blob/main/topics/architecture/README.md">View</a></td>
+        <td>📖 <a href="https://github.com/tungbq/devops-basics/blob/main/topics/architecture/README.md">View</a></td>
         <td>✔️ <a href="./topics/architecture/">Explore</a></td>
         <td>🏃 <a href="./topics/architecture/practice/">Explore</a></td>
     </tr>
@@ -278,7 +278,7 @@ We cover a wide range of DevOps topics in our content library, explore them unde
         <td><img width="32" src="https://upload.wikimedia.org/wikipedia/commons/8/87/Sql_data_base_with_logo.png"></td>
         <td>SQL</td>
         <td><a href="./topics/sql/">sql</a></td>
-        <td>📖 <a href="https://github.com/tungbq/devops-basic/blob/main/topics/sql/README.md">View</a></td>
+        <td>📖 <a href="https://github.com/tungbq/devops-basics/blob/main/topics/sql/README.md">View</a></td>
         <td>✔️ <a href="./topics/sql/basics/">Explore</a></td>
         <td>✔️ <a href="./topics/sql/practice/">Explore</a></td>
     </tr>
@@ -403,7 +403,7 @@ We cover a wide range of DevOps topics in our content library, explore them unde
         <td>🏃 <a href="./topics/opentofu/practice/">Explore</a></td>
     </tr>
     <tr>
-        <td><img height="28" src="https://aquasecurity.github.io/trivy/latest/imgs/logo.png" /></td>
+        <td><img height="28" src="https://raw.githubusercontent.com/aquasecurity/trivy/main/docs/imgs/logo.png" /></td>
         <td>Trivy</td>
         <td><a href="./topics/trivy/">trivy</a></td>
         <td>📖 <a href="https://trivy.dev/latest/docs/">View</a></td>
@@ -462,7 +462,7 @@ We cover a wide range of DevOps topics in our content library, explore them unde
 
 - See: [CONTRIBUTING.md](./CONTRIBUTING.md)
 - If you find this repository helpful, kindly consider showing your appreciation by giving it a star ⭐ Thanks! 💖
-- Looking for the issue to work on? Check the list of our open issues [**good first issue**](https://github.com/tungbq/devops-basic/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)
+- Looking for the issue to work on? Check the list of our open issues [**good first issue**](https://github.com/tungbq/devops-basics/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)
 - Feel free to open a new issue if you want to request more content about DevOps
 
 ## Contributors

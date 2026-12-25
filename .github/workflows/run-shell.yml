@@ -4,7 +4,8 @@ on:
   pull_request:
     branches: ['main']
     paths:
-      - 'topics/shell/'
+      - 'topics/shell/**'
+      - '.github/workflows/run-shell.yml'
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -13,4 +14,4 @@ jobs:
       - uses: actions/checkout@v7
       - run: ls
       - run: echo "Running basic.sh script"
-      - run: cd topics/shell/basic; bash ./basic.sh
+      - run: cd topics/shell/basics; bash ./basic.sh

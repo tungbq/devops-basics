@@ -22,5 +22,5 @@ A source-control branching model, where developers collaborate on code in a sing
 
 ## 5. Versioning
 
-- Kubernetes Release Versioning: https://github.com/kubernetes/sig-release/blob/master/release-engineering/versioning.md#kubernetes-release-versioning
+- Kubernetes Release Versioning: https://kubernetes.io/releases/version-skew-policy/
 - Semantic Versioning 2.0.0: https://semver.org/

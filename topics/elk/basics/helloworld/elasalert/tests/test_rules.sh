@@ -1,3 +1,4 @@
+#!/bin/bash
 # document: https://elastalert2.readthedocs.io/en/latest/ruletypes.html#testing-your-rule
 echo "Running rules check..."
 docker exec -it elastalert elastalert-test-rule "/opt/elastalert/rules/metricbeat_cpu_rule.yaml"

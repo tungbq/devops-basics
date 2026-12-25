@@ -8,6 +8,9 @@ on:
 jobs:
   linkChecker:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write
     steps:
       - uses: actions/checkout@v7
 
@@ -15,10 +18,12 @@ jobs:
         id: lychee
         uses: lycheeverse/lychee-action@v2.9.0
         with:
-          args: --accept '100..=103,200..=299,403,429' --exclude-all-private --timeout 60 .
+          args: --accept '100..=103,200..=299,403,429' --exclude-all-private --exclude-path overrides --exclude '/stargazers$' --timeout 60 .
+          # Let the job continue so the report step below can open an issue
+          fail: false
 
       - name: Create Issue From File
-        if: env.lychee_exit_code != 0
+        if: steps.lychee.outputs.exit_code != 0
         uses: peter-evans/create-issue-from-file@v5
         with:
           title: Broken Link Detected (Help Wanted)

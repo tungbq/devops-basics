@@ -40,5 +40,5 @@ In Azure DevOps set pipeline variables or variable groups for:
 
 ## References
 
-- https://learn.microsoft.com/en-us/azure/devops/pipelines/scripts/define-steps?view=azure-devops&tabs=yaml
-- https://learn.microsoft.com/en-us/azure/devops/pipelines/tasks/deploy/azure-web-app?view=azure-devops
+- https://learn.microsoft.com/en-us/azure/devops/pipelines/yaml-schema/steps
+- https://learn.microsoft.com/en-us/azure/devops/pipelines/tasks/reference/azure-web-app-v1
