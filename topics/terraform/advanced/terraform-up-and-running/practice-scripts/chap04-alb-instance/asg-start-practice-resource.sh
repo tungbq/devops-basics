@@ -1,3 +1,4 @@
+#!/bin/bash
 # Define vars
 CURRENT_PATH=$(pwd)
 ROOT_PATH="$CURRENT_PATH/../../"
