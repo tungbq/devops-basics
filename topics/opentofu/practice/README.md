@@ -44,7 +44,7 @@
 3. Run `tofu test` and observe results
 4. Intentionally break a test assertion to see the failure output
 
-**Reference**: https://opentofu.org/docs/language/tests/
+**Reference**: https://opentofu.org/docs/cli/commands/test/
 
 ---
 

@@ -4,7 +4,7 @@ This directory contains advanced examples for Grafana.
 
 ## Example 1: Creating a Dashboard via JSON
 
-- Refer to the official documentation: https://grafana.com/docs/grafana/latest/panels/export-import/
+- Refer to the official documentation: https://grafana.com/docs/grafana/latest/dashboards/build-dashboards/import-dashboards/
 
 ## Example 2: Setting up Alerting
 

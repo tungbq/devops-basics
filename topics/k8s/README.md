@@ -45,9 +45,9 @@
 
 - Checkout [advanced](./advanced/)
 
-### kube101 labs
+### Kubernetes basics tutorial
 
-- Visit: https://ibm.github.io/kube101/
+- Visit: https://kubernetes.io/docs/tutorials/kubernetes-basics/
 
 ### K8sHub
 

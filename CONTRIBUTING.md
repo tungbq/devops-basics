@@ -1,6 +1,6 @@
 # Contributing
 
-The following information provides a set of guidelines for contributing to the tungbq/devops-basic chain main repo. Use your best judgment, and, if you see room for improvement, please propose changes to this document.
+The following information provides a set of guidelines for contributing to the tungbq/devops-basics chain main repo. Use your best judgment, and, if you see room for improvement, please propose changes to this document.
 
 ## First steps
 
@@ -11,7 +11,7 @@ Once you find an existing issue that you want to work on or if you have a new is
 
 To contribute a change proposal, use the following workflow:
 
-1. [Fork the repository](https://github.com/tungbq/devops-basic).
+1. [Fork the repository](https://github.com/tungbq/devops-basics).
 2. If you find this repository helpful, kindly consider showing your appreciation by giving it a star ⭐ Thanks! 💖
 3. [Add an upstream](https://docs.github.com/en/github/collaborating-with-pull-requests/working-with-forks/syncing-a-fork) so that you can update your fork.
 4. Clone your fork to your computer.

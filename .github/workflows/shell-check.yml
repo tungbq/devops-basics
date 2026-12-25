@@ -1,10 +1,12 @@
 name: ShellCheck
 
-on: 
+on:
   workflow_dispatch:
-  ## Temporary disable run on main (avoid spamming notifications), only run on user trigger, to fix all existing issues first before adding to CI
-  # pull_request:
-  #   branches: ["main"]
+  pull_request:
+    branches: ['main']
+    paths:
+      - '**.sh'
+      - '.github/workflows/shell-check.yml'
 
 jobs:
   shellcheck:
@@ -14,4 +16,6 @@ jobs:
       - uses: actions/checkout@v7
       - name: Run ShellCheck
         uses: ludeeus/action-shellcheck@master
-      
+        with:
+          # Only errors fail the check until existing warnings are cleaned up
+          severity: error
