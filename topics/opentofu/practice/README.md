@@ -1,58 +1,241 @@
-# OpenTofu Practice
+# OpenTofu practice
 
-## Exercises
+Variables, loops, safe changes, modules and tests, all with local resources. No cloud account needed.
 
-### Exercise 1: Local Resources (No Cloud Required)
+**You need:** Docker. OpenTofu runs from its official image.
 
-1. Create an OpenTofu configuration that generates multiple local files
-2. Use `count` or `for_each` to create 3 files with different content
-3. Use variables and outputs
-4. Run `tofu plan`, `tofu apply`, verify the files, then `tofu destroy`
+```bash
+mkdir -p /tmp/tofu-practice && cd /tmp/tofu-practice
+tofu() { docker run --rm -i -u "$(id -u):$(id -g)" -e HOME=/tmp -v "$PWD:/work" -w /work ghcr.io/opentofu/opentofu:latest "$@"; }
+```
 
-**Goal**: Get comfortable with the core OpenTofu workflow
+## Exercise 1: First apply (beginner)
 
----
+Create a file `out/hello.txt` with OpenTofu.
 
-### Exercise 2: Migrate from Terraform to OpenTofu
+<details markdown="1">
+<summary>Solution</summary>
 
-1. Take an existing Terraform configuration (or use one from `topics/terraform/basics/`)
-2. Follow the migration guide: https://opentofu.org/docs/intro/migration/
-3. Run `tofu init -upgrade` to migrate
-4. Verify state is intact with `tofu state list`
-5. Run `tofu plan` and confirm no changes are detected
+```bash
+cat > main.tf <<'TF'
+terraform {
+  required_providers {
+    local = { source = "hashicorp/local", version = "~> 2.5" }
+  }
+}
 
-**Goal**: Understand OpenTofu's Terraform compatibility
+resource "local_file" "hello" {
+  filename = "${path.module}/out/hello.txt"
+  content  = "hello\n"
+}
+TF
+tofu init -input=false
+tofu apply -auto-approve -input=false
+```
 
----
+</details>
 
-### Exercise 3: State Encryption (OpenTofu-Exclusive)
+**Check:** a second plan finds nothing to change.
 
-1. Create a simple configuration with a local resource
-2. Add an `encryption` block using the `pbkdf2` key provider
-3. Apply the configuration — observe the state file is now encrypted
-4. Verify you cannot read the state file directly with `cat`
-5. Run `tofu state list` to confirm Tofu can still read it
+```bash
+grep -qx hello out/hello.txt
+tofu plan -detailed-exitcode -input=false
+```
 
-**Reference**: https://opentofu.org/docs/language/state/encryption/
+## Exercise 2: Variables, loops and outputs (beginner)
 
----
+Create one config file per service in the list `["api", "web"]`, and output the file names.
 
-### Exercise 4: Writing and Running Tests
+<details markdown="1">
+<summary>Solution</summary>
 
-1. Create a module that manages a local directory structure
-2. Write a `.tftest.hcl` test file with at least 2 test cases
-3. Run `tofu test` and observe results
-4. Intentionally break a test assertion to see the failure output
+```bash
+cat > services.tf <<'TF'
+variable "services" {
+  type    = set(string)
+  default = ["api", "web"]
+}
 
-**Reference**: https://opentofu.org/docs/cli/commands/test/
+resource "local_file" "service" {
+  for_each = var.services
+  filename = "${path.module}/out/${each.key}.conf"
+  content  = "service = ${each.key}\n"
+}
 
----
+output "files" {
+  value = [for f in local_file.service : f.filename]
+}
+TF
+tofu apply -auto-approve -input=false
+```
 
-### Exercise 5: Provider Configuration with Multiple Environments
+</details>
 
-1. Create a configuration with `dev` and `prod` workspaces
-2. Use `terraform.workspace` to set different values per environment
-3. Use `tofu workspace new dev` and `tofu workspace new prod`
-4. Apply to each workspace and compare state files
+**Check:**
 
-**Reference**: https://opentofu.org/docs/language/state/workspaces/
+```bash
+test -f out/api.conf && test -f out/web.conf
+tofu output -json files | grep 'web.conf'
+```
+
+## Exercise 3: Read the plan before you change (intermediate)
+
+Add a `worker` service. Save the plan, confirm it only adds, then apply exactly that plan.
+
+<details markdown="1">
+<summary>Solution</summary>
+
+```bash
+tofu plan -input=false -out=tfplan -var 'services=["api","web","worker"]' | tee plan.txt
+grep -q '1 to add, 0 to change, 0 to destroy' plan.txt
+tofu apply -input=false tfplan
+```
+
+</details>
+
+**Check:**
+
+```bash
+tofu state list | grep 'local_file.service\["worker"\]'
+```
+
+## Exercise 4: Rename without destroying (intermediate)
+
+Rename the resource `hello` to `greeting`. The plan must not destroy anything.
+
+<details markdown="1">
+<summary>Solution</summary>
+
+A `moved` block records the rename in code, so teammates get it too.
+
+```bash
+sed -i 's/resource "local_file" "hello"/resource "local_file" "greeting"/' main.tf
+cat >> main.tf <<'TF'
+
+moved {
+  from = local_file.hello
+  to   = local_file.greeting
+}
+TF
+tofu apply -auto-approve -input=false -var 'services=["api","web","worker"]' | tee apply.txt
+```
+
+</details>
+
+**Check:**
+
+```bash
+grep -q '0 added, 0 changed, 0 destroyed' apply.txt
+tofu state list | grep '^local_file.greeting$'
+```
+
+## Exercise 5: A tested module (advanced)
+
+Write a module that rejects names with spaces, and test both the good and the bad case.
+
+<details markdown="1">
+<summary>Solution</summary>
+
+```bash
+mkdir -p module/tests
+cat > module/main.tf <<'TF'
+variable "name" {
+  type = string
+  validation {
+    condition     = can(regex("^[a-z0-9-]+$", var.name))
+    error_message = "Use lowercase letters, digits and dashes."
+  }
+}
+
+output "bucket_name" {
+  value = "team-${var.name}"
+}
+TF
+cat > module/tests/name.tftest.hcl <<'TF'
+run "good_name" {
+  command = plan
+  variables {
+    name = "logs"
+  }
+  assert {
+    condition     = output.bucket_name == "team-logs"
+    error_message = "unexpected bucket name"
+  }
+}
+
+run "bad_name" {
+  command = plan
+  variables {
+    name = "My Logs"
+  }
+  expect_failures = [var.name]
+}
+TF
+cd module
+tofu init -input=false
+tofu test | tee ../test.txt
+cd ..
+```
+
+</details>
+
+**Check:**
+
+```bash
+grep -q '2 passed, 0 failed' test.txt
+```
+
+## Bonus: Encrypt the state (OpenTofu only)
+
+<details markdown="1">
+<summary>Solution</summary>
+
+Start from a fresh folder. Use a real secret manager for the passphrase outside practice.
+
+```bash
+mkdir encrypted && cd encrypted
+cat > main.tf <<'TF'
+terraform {
+  encryption {
+    key_provider "pbkdf2" "key" {
+      passphrase = "practice-only-passphrase"
+    }
+    method "aes_gcm" "m" {
+      keys = key_provider.pbkdf2.key
+    }
+    state {
+      method = method.aes_gcm.m
+    }
+  }
+}
+
+resource "terraform_data" "secret" {
+  input = "do-not-read-me"
+}
+TF
+tofu init -input=false
+tofu apply -auto-approve -input=false
+cd ..
+```
+
+</details>
+
+**Check:** the value is not readable in the state file.
+
+```bash
+! grep -q do-not-read-me encrypted/terraform.tfstate
+```
+
+## Clean up
+
+```bash
+tofu destroy -auto-approve -input=false
+cd /tmp && rm -rf /tmp/tofu-practice
+```
+
+## Go further
+
+- [Migrate from Terraform](https://opentofu.org/docs/intro/migration/)
+- [State encryption](https://opentofu.org/docs/language/state/encryption/)
+- [`tofu test`](https://opentofu.org/docs/cli/commands/test/)
+- [Workspaces](https://opentofu.org/docs/language/state/workspaces/)
