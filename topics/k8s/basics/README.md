@@ -1,0 +1,15 @@
+# Kubernetes basics
+
+| Example | What it shows |
+|---|---|
+| [helloworld](./helloworld/) | A deployment and a service for nginx, with a script that applies both |
+| [beginner](./beginner/) | More manifests to read and change: Gitea step by step, MySQL and nginx |
+| [beginner/GOOD-READ.md](./beginner/GOOD-READ.md) | Articles worth reading |
+
+```bash
+# Needs a cluster, for example kind or minikube
+cd topics/k8s/basics/helloworld
+./k8s-helloworld.sh
+```
+
+Next: [advanced](../advanced/).
