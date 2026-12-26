@@ -51,7 +51,12 @@ flowchart TB
 
 ### Hands-On Example
 
-- TODO
+Try one of these on a spare virtual machine (not your main computer):
+
+- [DevStack](https://docs.openstack.org/devstack/latest/): a full OpenStack from source, for learning and development
+- [MicroStack](https://canonical.com/microstack): a packaged OpenStack that installs in a few commands
+
+Then work through the basic tasks: create a project and a user, upload an image, create a network, launch an instance and attach a volume.
 
 ## 6. More
 

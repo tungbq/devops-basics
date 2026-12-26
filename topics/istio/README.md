@@ -48,7 +48,13 @@ flowchart LR
 
 ### Exploring Advanced Examples
 
-- TODO
+Install the [Bookinfo sample application](https://istio.io/latest/docs/examples/bookinfo/), then try these tasks on it:
+
+- [Traffic shifting](https://istio.io/latest/docs/tasks/traffic-management/traffic-shifting/): send a percentage of requests to a new version
+- [Fault injection](https://istio.io/latest/docs/tasks/traffic-management/fault-injection/): add delays and errors to test resilience
+- [Circuit breaking](https://istio.io/latest/docs/tasks/traffic-management/circuit-breaking/): stop calling an overloaded service
+- [Mutual TLS migration](https://istio.io/latest/docs/tasks/security/authentication/mtls-migration/): encrypt traffic between services
+- [Distributed tracing](https://istio.io/latest/docs/tasks/observability/distributed-tracing/): follow one request across services
 
 ## 5. More...
 
