@@ -1,12 +1,154 @@
-## FluxCD practice
+# FluxCD practice
 
-1. **Fork-and-sync**: fork [stefanprodan/podinfo](https://github.com/stefanprodan/podinfo), point your `GitRepository` source at your fork instead of the upstream repo (`flux create source git podinfo --url=https://github.com/<you>/podinfo ...`), then edit a value under `kustomize/` (e.g. `replicaCount` via a `kustomization.yaml` patch) and push. Watch `flux get kustomizations --watch` pick up the new revision within the `--interval` window, without ever running `kubectl apply` yourself.
+Sync a Git repository, see drift corrected, override settings and debug a broken source.
 
-2. **Prune in action**: with the demo running, delete one of the manifests from your forked repo's `kustomize/` path and push. Run `flux reconcile kustomization podinfo` and confirm with `kubectl get all -n default` that Flux removed the corresponding resource from the cluster — this is what `--prune=true` buys you over a one-shot `kubectl apply -k`.
+**You need:** `kubectl`, internet access and a throwaway cluster, for example [kind](https://kind.sigs.k8s.io/). The `flux` CLI is optional.
 
-3. **Break it, then read the logs**: point a `GitRepository` at a branch or path that doesn't exist (`--branch=does-not-exist`) and observe `flux get sources git` report `Ready: False`. Use `flux logs --level=error` to find the actual error, then fix the source and confirm it recovers on its own — no manual intervention beyond fixing the config.
+```bash
+kubectl apply --server-side -f https://github.com/fluxcd/flux2/releases/latest/download/install.yaml >/dev/null
+kubectl -n flux-system wait deployment --all --for=condition=Available --timeout=300s
+kubectl create namespace podinfo
+```
 
-4. **ArgoCD side-by-side**: if you've done the [`argocd`](../../argocd/) topic, compare the two mental models — ArgoCD's `Application` CRD couples "what to sync" and "where from" in one object with a UI on top, while Flux splits "where from" (`GitRepository`/`HelmRepository`/`OCIRepository`) from "what to do with it" (`Kustomization`/`HelmRelease`) as separate, composable CRDs. Write down one scenario where that separation is genuinely useful (hint: one source, multiple environments).
+## Exercise 1: Add a Git source (beginner)
 
-- Official Flux GitOps guides: https://fluxcd.io/flux/guides/
-- Flux vs ArgoCD FAQ: https://fluxcd.io/docs/faq/#flux-vs-argo-cd
+Tell Flux to watch the `master` branch of `stefanprodan/podinfo`.
+
+<details markdown="1">
+<summary>Solution</summary>
+
+```bash
+kubectl apply -f - <<'YAML'
+apiVersion: source.toolkit.fluxcd.io/v1
+kind: GitRepository
+metadata:
+  name: podinfo
+  namespace: flux-system
+spec:
+  interval: 1m
+  url: https://github.com/stefanprodan/podinfo
+  ref:
+    branch: master
+YAML
+```
+
+</details>
+
+**Check:**
+
+```bash
+kubectl -n flux-system wait gitrepository/podinfo --for=condition=Ready --timeout=180s
+```
+
+## Exercise 2: Apply a folder (beginner)
+
+Deploy the repository's `kustomize` folder into the namespace `podinfo`.
+
+<details markdown="1">
+<summary>Solution</summary>
+
+```bash
+kubectl apply -f - <<'YAML'
+apiVersion: kustomize.toolkit.fluxcd.io/v1
+kind: Kustomization
+metadata:
+  name: podinfo
+  namespace: flux-system
+spec:
+  interval: 30s
+  path: ./kustomize
+  prune: true
+  wait: true
+  targetNamespace: podinfo
+  sourceRef:
+    kind: GitRepository
+    name: podinfo
+YAML
+```
+
+</details>
+
+**Check:**
+
+```bash
+kubectl -n flux-system wait kustomization/podinfo --for=condition=Ready --timeout=300s
+kubectl -n podinfo get deployment podinfo
+```
+
+## Exercise 3: Drift correction (intermediate)
+
+Delete the deployment by hand and watch Flux bring it back.
+
+<details markdown="1">
+<summary>Solution</summary>
+
+Flux reapplies on its interval. The annotation asks it to do so now.
+
+```bash
+kubectl -n podinfo delete deployment podinfo
+kubectl -n flux-system annotate --overwrite kustomization/podinfo reconcile.fluxcd.io/requestedAt="$(date +%s)"
+```
+
+</details>
+
+**Check:**
+
+```bash
+kubectl -n podinfo wait --for=create deployment/podinfo --timeout=180s
+```
+
+## Exercise 4: Add metadata without forking (intermediate)
+
+Add the label `owner: practice` to the deployment from the Flux side.
+
+<details markdown="1">
+<summary>Solution</summary>
+
+```bash
+kubectl -n flux-system patch kustomization podinfo --type merge \
+  -p '{"spec":{"commonMetadata":{"labels":{"owner":"practice"}}}}'
+```
+
+</details>
+
+**Check:**
+
+```bash
+kubectl -n podinfo wait deployment/podinfo --for=jsonpath='{.metadata.labels.owner}'=practice --timeout=180s
+```
+
+## Exercise 5: Break it, then diagnose it (advanced)
+
+Point the source at a branch that does not exist, find the error, and fix it.
+
+<details markdown="1">
+<summary>Solution</summary>
+
+```bash
+kubectl -n flux-system patch gitrepository podinfo --type merge -p '{"spec":{"ref":{"branch":"does-not-exist"}}}'
+kubectl -n flux-system wait gitrepository/podinfo --for=condition=Ready=false --timeout=120s
+kubectl -n flux-system get gitrepository podinfo -o jsonpath='{.status.conditions[?(@.type=="Ready")].message}{"\n"}'
+kubectl -n flux-system patch gitrepository podinfo --type merge -p '{"spec":{"ref":{"branch":"master"}}}'
+```
+
+</details>
+
+**Check:**
+
+```bash
+kubectl -n flux-system wait gitrepository/podinfo --for=condition=Ready --timeout=180s
+```
+
+## Clean up
+
+```bash
+kubectl -n flux-system delete kustomization podinfo
+kubectl delete -f https://github.com/fluxcd/flux2/releases/latest/download/install.yaml >/dev/null
+kubectl delete namespace podinfo --ignore-not-found
+```
+
+## Go further
+
+- Fork `podinfo`, point the source at your fork and push a change.
+- [Flux guides](https://fluxcd.io/flux/guides/)
+- [Flux and Argo CD compared](https://fluxcd.io/docs/faq/#flux-vs-argo-cd)
