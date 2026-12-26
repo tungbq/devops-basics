@@ -1,0 +1,20 @@
+parameters:
+  - name: environment
+    type: string
+    values:
+      - staging
+      - production
+
+jobs:
+  # A deployment job records its history on the environment, where approvals are set
+  - deployment: deploy_${{ parameters.environment }}
+    environment: ${{ parameters.environment }}
+    strategy:
+      runOnce:
+        deploy:
+          steps:
+            - download: current
+              artifact: app
+
+            - script: cat "$(Pipeline.Workspace)/app/app.txt"
+              displayName: Deploy to ${{ parameters.environment }}

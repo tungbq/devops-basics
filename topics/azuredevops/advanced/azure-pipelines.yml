@@ -1,0 +1,38 @@
+# A multi-stage pipeline: build and test once, then deploy the same artifact to staging and production.
+trigger:
+  branches:
+    include:
+      - main
+
+pr:
+  - main
+
+variables:
+  appName: demo-app
+
+pool:
+  vmImage: ubuntu-latest
+
+stages:
+  - stage: Build
+    jobs:
+      - template: templates/build-job.yml
+        parameters:
+          appName: $(appName)
+
+  - stage: Staging
+    dependsOn: Build
+    # pull requests are built and tested, but never deployed
+    condition: and(succeeded(), ne(variables['Build.Reason'], 'PullRequest'))
+    jobs:
+      - template: templates/deploy-job.yml
+        parameters:
+          environment: staging
+
+  - stage: Production
+    dependsOn: Staging
+    condition: and(succeeded(), eq(variables['Build.SourceBranch'], 'refs/heads/main'))
+    jobs:
+      - template: templates/deploy-job.yml
+        parameters:
+          environment: production
