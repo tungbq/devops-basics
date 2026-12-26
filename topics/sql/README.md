@@ -2,7 +2,7 @@
 
 ### Overview
 
-- MySQL, also known as K8s, is an open-source system for automating deployment, scaling, and management of containerized applications.
+- MySQL is an open-source relational database. Data lives in tables with a fixed structure, and you read and change it with SQL.
 
 ### How it fits together
 
