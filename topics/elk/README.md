@@ -11,6 +11,16 @@
 
 ![elk_architecture](../../assets/images/elk/elk_architecture.png)
 
+### How it fits together
+
+Logs are shipped, parsed, indexed and then searched.
+
+```mermaid
+flowchart LR
+  S[Apps and servers] --> B[Beats: ship] --> L[Logstash: parse] --> E[(Elasticsearch: index)] --> K[Kibana: search and visualise]
+  B -. simple logs .-> E
+```
+
 ### Official website documentation of ELK
 
 - https://www.elastic.co/guide/index.html

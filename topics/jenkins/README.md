@@ -8,6 +8,18 @@
 
 - N/A
 
+### How it fits together
+
+The controller schedules pipelines onto agents.
+
+```mermaid
+flowchart LR
+  G[(Git)] -- webhook --> C[Jenkins controller]
+  J[Jenkinsfile] --> C
+  C --> A1[Agent: build] --> A2[Agent: test] --> D[Deploy]
+  P[Plugins and credentials] -.- C
+```
+
 ### Official website documentation of Jenkins
 
 - https://www.jenkins.io/doc/

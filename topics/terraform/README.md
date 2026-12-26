@@ -11,6 +11,19 @@
 
 - https://developer.hashicorp.com/terraform/intro#how-does-terraform-work
 
+### How it fits together
+
+Terraform compares your code with its state and changes only the difference.
+
+```mermaid
+flowchart LR
+  C[.tf files] --> I[init] --> P[plan] --> A[apply] --> R[Cloud resources]
+  A --> S[(State)]
+  S --> P
+  I -. downloads .-> Pr[Providers] --> R
+  M[Modules] -.- C
+```
+
 ### Official website documentation of Terraform
 
 - https://developer.hashicorp.com/terraform/docs

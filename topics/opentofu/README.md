@@ -27,6 +27,18 @@ OpenTofu is:
 
 - https://opentofu.org/docs/
 
+### How it fits together
+
+The same plan and apply loop as Terraform, with open-source governance and state encryption.
+
+```mermaid
+flowchart LR
+  C[.tf files] --> I[tofu init] --> P[tofu plan] --> A[tofu apply] --> R[Real infrastructure]
+  A --> S[(Encrypted state)]
+  S --> P
+  I -. downloads .-> Pr[Providers]
+```
+
 ## 2. Prerequisites
 
 - Basic Linux command-line skills

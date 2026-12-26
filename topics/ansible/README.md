@@ -10,6 +10,19 @@
 
 (Image source provided by https://www.interviewbit.com/blog/ansible-architecture/)
 
+### How it fits together
+
+A control node pushes configuration over SSH; managed hosts need no agent.
+
+```mermaid
+flowchart LR
+  P[Playbook] --> C[Control node]
+  I[Inventory] --> C
+  C -- SSH --> H1[Web host]
+  C -- SSH --> H2[DB host]
+  P -. uses .-> M[Roles and modules]
+```
+
 ### Official website documentation of Ansible
 
 - Visit https://www.ansible.com/

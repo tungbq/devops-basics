@@ -4,6 +4,18 @@
 
 - MySQL, also known as K8s, is an open-source system for automating deployment, scaling, and management of containerized applications.
 
+### How it fits together
+
+Clients send SQL; the server plans it and uses indexes to reach the data.
+
+```mermaid
+flowchart LR
+  A[App or client] --> C[Connection] --> P[Parser and optimiser] --> E[Storage engine]
+  E --> I[(Indexes)]
+  E --> T[(Tables)]
+  E --> B[Binary log] --> R[(Replica and backups)]
+```
+
 ### Official website documentation of MySQL
 
 - Visit https://dev.mysql.com/doc/

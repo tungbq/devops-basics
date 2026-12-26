@@ -8,6 +8,18 @@
 
 - N/A
 
+### How it fits together
+
+One server block can serve files, proxy, balance and limit requests.
+
+```mermaid
+flowchart LR
+  U[Client] --> S[server block] --> L{location}
+  L --> F[Static files]
+  L --> P[proxy_pass] --> Up[upstream] --> A1[app 1]
+  Up --> A2[app 2]
+```
+
 ### Official website documentation of Nginx
 
 - https://nginx.org/

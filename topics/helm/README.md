@@ -8,6 +8,19 @@
 
 ![helm_workflow](https://v2.helm.sh/img/chart-illustration.png)
 
+### How it fits together
+
+A chart plus values renders Kubernetes manifests, tracked as a release.
+
+```mermaid
+flowchart LR
+  C[Chart templates] --> R[helm install or upgrade]
+  V[values.yaml] --> R
+  R --> M[Rendered manifests] --> K[Kubernetes]
+  R --> H[(Release history)] -- rollback --> R
+  Repo[(Chart repo or OCI)] --> C
+```
+
 ### Official website documentation of Helm
 
 - https://helm.sh/docs/

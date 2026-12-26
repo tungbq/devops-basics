@@ -76,3 +76,14 @@ TBD
 
 **Recommended Books**
 N/A
+
+### How it fits together
+
+A CDN answers from a server near the user and only goes to your origin when it must.
+
+```mermaid
+flowchart LR
+  U[User] --> E[Akamai edge server]
+  E -- cache hit --> U
+  E -- cache miss --> W[WAF and rules] --> O[Your origin]
+```

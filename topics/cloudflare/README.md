@@ -4,6 +4,17 @@
 
 - Cloudflare is one of the biggest networks operating on the Internet. People use Cloudflare services for the purposes of increasing the security and performance of their web sites and services.
 
+### How it fits together
+
+Traffic passes through Cloudflare before it reaches your server.
+
+```mermaid
+flowchart LR
+  U[User] --> D[DNS] --> E[Edge: CDN and TLS] --> W[WAF and DDoS protection] --> O[Origin server]
+  E --> K[Workers: code at the edge]
+  T[Tunnel] -. private link .- O
+```
+
 ### Official website of Cloudflare
 
 - https://www.cloudflare.com/

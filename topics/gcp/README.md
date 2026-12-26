@@ -42,6 +42,20 @@ Google Cloud Platform (GCP) is Google's suite of cloud computing services that r
 
 - https://cloud.google.com/docs
 
+### How it fits together
+
+How Google Cloud organises resources.
+
+```mermaid
+flowchart TB
+  O[Organization] --> F[Folders] --> P[Project]
+  P --> N[VPC network]
+  P --> C[Compute Engine, Cloud Run or GKE]
+  P --> D[(Cloud Storage and Cloud SQL)]
+  I[IAM] -.- P
+  N --- C --> D
+```
+
 ## 2. Prerequisites
 
 - Basic Linux command-line skills

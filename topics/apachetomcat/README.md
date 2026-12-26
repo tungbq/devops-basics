@@ -26,6 +26,17 @@ Source: https://en.wikipedia.org/wiki/Apache_Tomcat
 
 ---
 
+### How it fits together
+
+Tomcat runs Java web applications packaged as WAR files.
+
+```mermaid
+flowchart LR
+  U[Client] --> C[Connector HTTP 8080] --> E[Engine] --> H[Host] --> W[Web app context]
+  W --> S[Servlets and JSP]
+  R[WAR file] -- deploy --> W
+```
+
 ## 2. Prerequisites
 
 - Basic knowledge of Java and web server technologies.

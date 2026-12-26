@@ -39,6 +39,22 @@ Input ─────────►│  │  Scanner │  │      Detectors   
 - https://trivy.dev/latest/docs/
 - GitHub: https://github.com/aquasecurity/trivy
 
+### How it fits together
+
+One scanner for the things you ship.
+
+```mermaid
+flowchart LR
+  I[Container image] --> T[Trivy]
+  F[Filesystem and repo] --> T
+  Ic[IaC and Kubernetes] --> T
+  DB[(Vulnerability database)] --> T
+  T --> V[CVEs]
+  T --> M[Misconfigurations]
+  T --> Se[Secrets]
+  T --> B[SBOM]
+```
+
 ## 2. Prerequisites
 
 - Docker (to scan container images)

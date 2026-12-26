@@ -10,6 +10,19 @@ Argo CD is a declarative, GitOps continuous delivery tool for Kubernetes.
 
 ![argocd_architecture](https://argo-cd.readthedocs.io/en/stable/assets/argocd_architecture.png)
 
+### How it fits together
+
+GitOps: the cluster pulls its desired state from Git.
+
+```mermaid
+flowchart LR
+  Dev[Developer] -- merge --> G[(Git repo: manifests)]
+  A[Argo CD] -- watches --> G
+  A -- sync --> K[Kubernetes cluster]
+  K -- live state --> A
+  A -- drift --> N[OutOfSync alert or self-heal]
+```
+
 ### Official website documentation of docker
 
 - Access the complete [official ArgoCD repo](https://github.com/argoproj/argo-cd) for detailed information and references.

@@ -50,6 +50,18 @@ This is the same category as ArgoCD (see the [`argocd`](../argocd/) topic) — b
 - https://fluxcd.io/docs/
 - GitHub: https://github.com/fluxcd/flux2
 
+### How it fits together
+
+A set of controllers keeps the cluster matching Git.
+
+```mermaid
+flowchart LR
+  G[(Git, Helm or OCI source)] --> S[source-controller]
+  S --> K[kustomize-controller] --> C[Cluster]
+  S --> H[helm-controller] --> C
+  C --> N[notification-controller] --> M[Chat alerts]
+```
+
 ## 2. Prerequisites
 
 - A Kubernetes cluster (this topic uses a local [`kind`](../k8s/) cluster — no cloud account needed)

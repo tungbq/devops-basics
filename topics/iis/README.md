@@ -20,6 +20,15 @@
 - It supports HTTP, HTTPS, FTP, SMTP, and more.
 - See details at: https://learn.microsoft.com/en-us/iis/get-started/introduction-to-iis/
 
+### How it fits together
+
+Windows web server: sites receive requests, application pools isolate the processes.
+
+```mermaid
+flowchart LR
+  U[Client] --> H[HTTP.sys] --> S[Site and binding] --> P[Application pool] --> W[w3wp.exe worker] --> A[ASP.NET app]
+```
+
 ## 2. Prerequisites
 
 - Basic knowledge of web servers and hosting.

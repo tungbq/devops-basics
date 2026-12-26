@@ -10,6 +10,18 @@ GitHub Actions is a continuous integration and continuous delivery (CI/CD) platf
 
 - N/A
 
+### How it fits together
+
+An event starts a workflow; jobs run on runners.
+
+```mermaid
+flowchart LR
+  E[Event: push, PR, schedule] --> W[Workflow YAML]
+  W --> J1[Job: test] --> J2[Job: build] --> J3[Job: deploy]
+  J1 -. runs on .-> R[Runner]
+  J2 --> A[(Artifacts and cache)]
+```
+
 ### Official website documentation of GitHub Action
 
 - https://docs.github.com/en/enterprise-cloud@latest/actions

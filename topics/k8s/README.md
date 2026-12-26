@@ -9,6 +9,25 @@
 ![k8s-architecture](https://d33wubrfki0l68.cloudfront.net/2475489eaf20163ec0f54ddc1d92aa8d4c87c96b/e7c81/images/docs/components-of-kubernetes.svg)
 (Source provided by https://kubernetes.io/docs/concepts/overview/components/)
 
+### How it fits together
+
+You declare the state you want; the control plane makes the nodes match it.
+
+```mermaid
+flowchart TB
+  U[kubectl] --> API[API server]
+  subgraph Control plane
+    API --- E[(etcd)]
+    S[Scheduler] --- API
+    C[Controllers] --- API
+  end
+  subgraph Worker node
+    K[kubelet] --> Po[Pods]
+    P[kube-proxy] --- Po
+  end
+  API --- K
+```
+
 ### Official website documentation of Kubernetes
 
 - Visit https://kubernetes.io/

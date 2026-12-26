@@ -12,6 +12,19 @@
 
 - (Image source provided by https://prometheus.io/docs/introduction/overview/#architecture)
 
+### How it fits together
+
+Prometheus pulls metrics, stores them, and fires alerts from rules.
+
+```mermaid
+flowchart LR
+  T[Targets and exporters] -- /metrics --> P[Prometheus]
+  D[Service discovery] --> P
+  P --> S[(Time series DB)]
+  P --> R[Alert rules] --> A[Alertmanager] --> N[Chat or on-call]
+  G[Grafana] -- PromQL --> P
+```
+
 ### Official website documentation of Prometheus
 
 - https://prometheus.io/docs/introduction/overview/

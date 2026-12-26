@@ -20,6 +20,18 @@
 
 - See details at: https://docs.dynatrace.com/docs/shortlink/intro#get-started-with-the-platform
 
+### How it fits together
+
+One agent collects data; the platform links it and finds the root cause.
+
+```mermaid
+flowchart LR
+  H[Hosts and containers] --> A[OneAgent] --> P[Dynatrace platform]
+  P --> T[Topology map]
+  P --> AI[Davis AI: root cause] --> N[Alerts]
+  P --> D[Dashboards]
+```
+
 ## 2. Prerequisites
 
 - Basic knowledge of application and infrastructure monitoring.

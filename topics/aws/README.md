@@ -10,6 +10,21 @@ Amazon Web Services (AWS) is the world’s most comprehensive and broadly adopte
 
 - N/A
 
+### How it fits together
+
+A typical web application on AWS.
+
+```mermaid
+flowchart LR
+  U[Users] --> R[Route 53] --> CF[CloudFront] --> ALB[Load balancer]
+  subgraph VPC
+    ALB --> C[EC2, ECS or EKS] --> DB[(RDS)]
+  end
+  C --> S3[(S3)]
+  IAM[IAM] -.- C
+  CW[CloudWatch] -.- C
+```
+
 ### Official website documentation of AWS
 
 - https://docs.aws.amazon.com/
