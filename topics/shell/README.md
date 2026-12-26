@@ -43,13 +43,13 @@ flowchart LR
 
 ### Shell Hello World
 
-- See: [basics](./basics/)
+- See: [basics](https://github.com/tungbq/devops-basics/tree/main/topics/shell/basics)
 
 ## 5. Beyond the Basics
 
 ### Hands-On Example
 
-- Do more practice execises at [advanced](./advanced/)
+- Do more practice execises at [advanced](https://github.com/tungbq/devops-basics/tree/main/topics/shell/advanced)
 
 ## 6. More...
 

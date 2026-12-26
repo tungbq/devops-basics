@@ -44,7 +44,7 @@ flowchart LR
 
 ### Git Hello World
 
-- Check the [helloworld/](./basics/hello-world/) directory to create a simple Git demo.
+- Check the [helloworld/](https://github.com/tungbq/devops-basics/tree/main/topics/git/basics/hello-world) directory to create a simple Git demo.
 
 ## 5. Beyond the Basics
 

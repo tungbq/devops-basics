@@ -43,7 +43,6 @@ theme:
     - navigation.path
     - navigation.top
     - navigation.footer
-    - navigation.indexes
     - search.highlight
     - search.share
     - search.suggest
@@ -130,7 +129,7 @@ nav:
   - Home: index.md
   - Getting Started: getting-started/README.md
   - Topics:
-    - All Topics: topics/README.md
+    - All Topics: topics/index.md
     - CI/CD:
       - Jenkins: topics/jenkins/README.md
       - GitHub Actions: topics/github-action/README.md

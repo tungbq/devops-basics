@@ -71,7 +71,7 @@ Browse **40+ topics** organized by category. Each topic includes official docs, 
 
     Build, ship, and run applications in containers.
 
-    [:octicons-book-16: Docs](https://docs.docker.com/) &nbsp;·&nbsp; [:octicons-code-16: Basics](docker/basics/) &nbsp;·&nbsp; [:octicons-beaker-16: Practice](docker/practice/)
+    [:octicons-book-16: Docs](https://docs.docker.com/) &nbsp;·&nbsp; [:octicons-code-16: Basics](https://github.com/tungbq/devops-basics/tree/main/topics/docker/basics) &nbsp;·&nbsp; [:octicons-beaker-16: Practice](docker/practice/)
 
 -   :simple-kubernetes: **Kubernetes**
 
@@ -79,7 +79,7 @@ Browse **40+ topics** organized by category. Each topic includes official docs, 
 
     Container orchestration at scale — deployments, services, and more.
 
-    [:octicons-book-16: Docs](https://kubernetes.io/docs/home/) &nbsp;·&nbsp; [:octicons-code-16: Basics](k8s/basics/helloworld) &nbsp;·&nbsp; [:octicons-beaker-16: Practice](k8s/practice/)
+    [:octicons-book-16: Docs](https://kubernetes.io/docs/home/) &nbsp;·&nbsp; [:octicons-code-16: Basics](https://github.com/tungbq/devops-basics/tree/main/topics/k8s/basics/helloworld) &nbsp;·&nbsp; [:octicons-beaker-16: Practice](k8s/practice/)
 
 -   :simple-helm: **Helm**
 
@@ -175,7 +175,7 @@ Browse **40+ topics** organized by category. Each topic includes official docs, 
 
     Microsoft's end-to-end DevOps platform with Boards, Pipelines, and Repos.
 
-    [:octicons-book-16: Docs](https://learn.microsoft.com/en-us/azure/devops) &nbsp;·&nbsp; [:octicons-code-16: Basics](azuredevops/basics/) &nbsp;·&nbsp; [:octicons-beaker-16: Practice](azuredevops/practice/)
+    [:octicons-book-16: Docs](https://learn.microsoft.com/en-us/azure/devops) &nbsp;·&nbsp; [:octicons-code-16: Basics](https://github.com/tungbq/devops-basics/tree/main/topics/azuredevops/basics) &nbsp;·&nbsp; [:octicons-beaker-16: Practice](azuredevops/practice/)
 
 -   :simple-openstack: **OpenStack**
 
@@ -199,7 +199,7 @@ Browse **40+ topics** organized by category. Each topic includes official docs, 
 
     Time-series metrics collection and alerting for cloud-native systems.
 
-    [:octicons-book-16: Docs](https://prometheus.io/docs/) &nbsp;·&nbsp; [:octicons-code-16: Basics](prometheus/basics/) &nbsp;·&nbsp; [:octicons-beaker-16: Practice](prometheus/practice/)
+    [:octicons-book-16: Docs](https://prometheus.io/docs/) &nbsp;·&nbsp; [:octicons-code-16: Basics](https://github.com/tungbq/devops-basics/tree/main/topics/prometheus/basics) &nbsp;·&nbsp; [:octicons-beaker-16: Practice](prometheus/practice/)
 
 -   :simple-grafana: **Grafana**
 
@@ -215,7 +215,7 @@ Browse **40+ topics** organized by category. Each topic includes official docs, 
 
     Elasticsearch + Logstash + Kibana for centralized log management.
 
-    [:octicons-book-16: Docs](https://www.elastic.co/guide/index.html) &nbsp;·&nbsp; [:octicons-code-16: Basics](elk/basics/) &nbsp;·&nbsp; [:octicons-beaker-16: Practice](elk/practice/)
+    [:octicons-book-16: Docs](https://www.elastic.co/guide/index.html) &nbsp;·&nbsp; [:octicons-code-16: Basics](https://github.com/tungbq/devops-basics/tree/main/topics/elk/basics) &nbsp;·&nbsp; [:octicons-beaker-16: Practice](elk/practice/)
 
 -   :octicons-graph-16: **Dynatrace**
 
@@ -335,7 +335,7 @@ Browse **40+ topics** organized by category. Each topic includes official docs, 
 
     Bash scripting for automation, text processing, and system administration.
 
-    [:octicons-book-16: Docs](https://devdocs.io/bash/) &nbsp;·&nbsp; [:octicons-code-16: Basics](shell/basics/) &nbsp;·&nbsp; [:octicons-beaker-16: Practice](shell/practice/)
+    [:octicons-book-16: Docs](https://devdocs.io/bash/) &nbsp;·&nbsp; [:octicons-code-16: Basics](https://github.com/tungbq/devops-basics/tree/main/topics/shell/basics) &nbsp;·&nbsp; [:octicons-beaker-16: Practice](shell/practice/)
 
 -   :fontawesome-brands-python: **Python**
 
@@ -343,7 +343,7 @@ Browse **40+ topics** organized by category. Each topic includes official docs, 
 
     Python for DevOps automation, scripting, and tooling.
 
-    [:octicons-book-16: Docs](https://www.python.org/doc/) &nbsp;·&nbsp; [:octicons-code-16: Basics](python/basics/) &nbsp;·&nbsp; [:octicons-beaker-16: Practice](python/practice/)
+    [:octicons-book-16: Docs](https://www.python.org/doc/) &nbsp;·&nbsp; [:octicons-code-16: Basics](https://github.com/tungbq/devops-basics/tree/main/topics/python/basics) &nbsp;·&nbsp; [:octicons-beaker-16: Practice](python/practice/)
 
 -   :simple-apachegroovy: **Groovy**
 

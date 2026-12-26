@@ -185,5 +185,5 @@ cd /tmp && rm -rf /tmp/ansible-practice
 
 ## Go further
 
-- Projects in this repo: [advanced/](../advanced/)
+- Projects in this repo: [advanced/](https://github.com/tungbq/devops-basics/tree/main/topics/ansible/advanced)
 - [Ansible getting started](https://docs.ansible.com/ansible/latest/getting_started/index.html)

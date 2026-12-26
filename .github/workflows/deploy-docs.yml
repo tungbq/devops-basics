@@ -38,7 +38,7 @@ jobs:
         # into docs/ so MkDocs can find them without moving any files.
         run: |
           cd docs
-          for d in topics getting-started projects troubleshooting; do
+          for d in topics getting-started projects troubleshooting assets; do
             ln -sfn ../$d $d
             echo "Linked: $d"
           done

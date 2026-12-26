@@ -6,7 +6,7 @@
 - Main files:
 
   - [nginx.conf](./nginx.conf): Contains basic NGINX configuration
-  - [html](./html/): Contains HTML file for web server running with python
+  - [html](https://github.com/tungbq/devops-basics/tree/main/topics/nginx/basics/html): Contains HTML file for web server running with python
   - [docker-compose.yaml](./docker-compose.yaml): To deploy 2 separated containers for this demo (Nginx + HTTP web server)
 
 - Run the hands on:

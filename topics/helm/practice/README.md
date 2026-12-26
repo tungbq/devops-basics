@@ -132,6 +132,6 @@ cd /tmp && rm -rf /tmp/helm-practice
 
 ## Go further
 
-- Charts in this repo: [advanced/](../advanced/)
+- Charts in this repo: [advanced/](https://github.com/tungbq/devops-basics/tree/main/topics/helm/advanced)
 - [Chart template guide](https://helm.sh/docs/chart_template_guide/getting_started/)
 - [A large real-world chart: Jenkins](https://github.com/jenkinsci/helm-charts)

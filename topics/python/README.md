@@ -53,7 +53,7 @@ flowchart LR
 
 ### Hands-On Example
 
-- Find more examples at [advanced](./advanced/)
+- Find more examples at [advanced](https://github.com/tungbq/devops-basics/tree/main/topics/python/advanced)
 
 ## 6. More...
 

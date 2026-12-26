@@ -54,7 +54,7 @@ flowchart LR
 
 ### Hands-On Example
 
-- Explore a practical hands-on example in the [advanced directory](./advanced/) to quickly start using Docker.
+- Explore a practical hands-on example in the [advanced directory](https://github.com/tungbq/devops-basics/tree/main/topics/docker/advanced) to quickly start using Docker.
 
 ## 6. More
 

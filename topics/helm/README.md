@@ -49,7 +49,7 @@ flowchart LR
 
 ### Hands-On Example
 
-- Check the [advanced/](./advanced/) directory for more Helm examples.
+- Check the [advanced/](https://github.com/tungbq/devops-basics/tree/main/topics/helm/advanced) directory for more Helm examples.
 
 ## 6. More...
 

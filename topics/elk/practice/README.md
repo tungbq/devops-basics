@@ -155,5 +155,5 @@ cd /tmp && rm -rf /tmp/elk-practice
 
 ## Go further
 
-- Examples in this repo: [advanced/](../advanced/)
+- Examples in this repo: [advanced/](https://github.com/tungbq/devops-basics/tree/main/topics/elk/advanced)
 - [Elasticsearch documentation](https://www.elastic.co/docs)
