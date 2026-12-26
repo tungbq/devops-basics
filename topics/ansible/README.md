@@ -47,7 +47,7 @@ flowchart LR
 
 ### Exploring Advanced Examples
 
-- Checkout [advanced](./advanced/)
+- Checkout [advanced](https://github.com/tungbq/devops-basics/tree/main/topics/ansible/advanced)
 
 ## 5. More
 

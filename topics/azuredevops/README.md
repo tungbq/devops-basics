@@ -41,7 +41,7 @@ flowchart LR
 
 ### Azure DevOps Hello World
 
-- Check the [basic/](./basics/) directory to create a simple Azure DevOps pipeline.
+- Check the [basic/](https://github.com/tungbq/devops-basics/tree/main/topics/azuredevops/basics) directory to create a simple Azure DevOps pipeline.
 
 ## 5. Beyond the Basics
 

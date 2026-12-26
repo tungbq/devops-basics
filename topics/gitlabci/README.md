@@ -48,7 +48,7 @@ flowchart LR
 
 ### Gitlab CI Hello World
 
-- Check the [basic/](./basics/) directory to create a simple Gitlab CI demo.
+- Check the [basic/](https://github.com/tungbq/devops-basics/tree/main/topics/gitlabci/basics) directory to create a simple Gitlab CI demo.
 
 ## 5. Beyond the Basics
 

@@ -62,7 +62,7 @@ flowchart TB
 
 ### Exploring Advanced Examples
 
-- Checkout [advanced](./advanced/)
+- Checkout [advanced](https://github.com/tungbq/devops-basics/tree/main/topics/k8s/advanced)
 
 ### Kubernetes basics tutorial
 

@@ -10,6 +10,6 @@
 
 # Practice with ELK
 
-- Install ELK, via [docker-compose](./installation/docker-compose/)
+- Install ELK, via [docker-compose](https://github.com/tungbq/devops-basics/tree/main/topics/elk/basics/helloworld/installation/docker-compose)
 - Ingest metrics, via [metric-beat](./metric-beat/)
 - Explore the data via Kibana, via http://localhost:5601
