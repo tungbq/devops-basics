@@ -1,0 +1,74 @@
+name: Practice Tests
+
+# Runs the exercises on the practice pages so they do not go out of date unnoticed.
+on:
+  pull_request:
+    paths:
+      - "topics/*/practice/README.md"
+      - "tools/run-practice.py"
+      - ".github/workflows/practice-tests.yml"
+  workflow_dispatch:
+  schedule:
+    - cron: "0 3 * * 1" # Mondays
+
+permissions:
+  contents: read
+
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    outputs:
+      pages: ${{ steps.list.outputs.pages }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - id: list
+        env:
+          BASE_REF: ${{ github.base_ref }}
+        run: |
+          if [ -n "$BASE_REF" ]; then
+            pages=$(python3 tools/run-practice.py --list --since "origin/$BASE_REF")
+          else
+            pages=$(python3 tools/run-practice.py --list)
+          fi
+          echo "pages=$pages" >> "$GITHUB_OUTPUT"
+
+  test:
+    needs: list
+    if: needs.list.outputs.pages != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      max-parallel: 10
+      matrix:
+        include: ${{ fromJSON(needs.list.outputs.pages) }}
+    name: ${{ matrix.topic }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Install Ansible
+        if: matrix.topic == 'ansible'
+        run: pipx install --force ansible-core
+
+      - name: Set up Node.js
+        if: matrix.topic == 'cloudflare' || matrix.topic == 'gitlabci'
+        uses: actions/setup-node@v7
+        with:
+          node-version: 22
+
+      - name: Install gitlab-ci-local
+        if: matrix.topic == 'gitlabci'
+        run: npm install -g gitlab-ci-local@4
+
+      - name: Install Packer
+        if: matrix.topic == 'packer'
+        uses: hashicorp/setup-packer@v3.4.0
+
+      - name: Create a throwaway cluster
+        if: matrix.cluster
+        run: kind create cluster --wait 120s
+
+      - name: Run the exercises
+        run: python3 tools/run-practice.py "${{ matrix.topic }}"
