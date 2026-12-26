@@ -1,0 +1,25 @@
+services:
+  prometheus:
+    image: prom/prometheus:v3.5.0
+    command:
+      - --config.file=/etc/prometheus/prometheus.yml
+      - --web.enable-lifecycle
+    ports:
+      - "127.0.0.1:9090:9090"
+    volumes:
+      - ./conf/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+      - ./conf/rules.yml:/etc/prometheus/rules.yml:ro
+  node-exporter:
+    image: prom/node-exporter:v1.9.1
+  alertmanager:
+    image: prom/alertmanager:v0.28.1
+    ports:
+      - "127.0.0.1:9093:9093"
+    volumes:
+      - ./conf/alertmanager.yml:/etc/alertmanager/alertmanager.yml:ro
+  # Stands in for Slack or a pager: it prints every notification it receives
+  webhook:
+    image: python:3.12-slim
+    command: python -u /app/webhook.py
+    volumes:
+      - ./conf/webhook.py:/app/webhook.py:ro

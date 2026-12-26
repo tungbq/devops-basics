@@ -1,0 +1,18 @@
+groups:
+  # Recording rules store the result of an expression as a new series,
+  # so dashboards and alerts do not compute it again and again.
+  - name: node-recording
+    rules:
+      - record: instance:node_cpu_utilisation:ratio
+        expr: 1 - avg by (instance) (rate(node_cpu_seconds_total{mode="idle"}[1m]))
+
+  - name: availability
+    rules:
+      - alert: InstanceDown
+        expr: up == 0
+        # must stay true this long before the alert fires
+        for: 15s
+        labels:
+          severity: critical
+        annotations:
+          summary: "{{ $labels.instance }} of job {{ $labels.job }} is down"

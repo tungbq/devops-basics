@@ -1,0 +1,9 @@
+# A stand-in application: it only says which instance answered.
+server {
+    listen 80;
+    default_type text/plain;
+
+    location / {
+        return 200 "hello from ${APP_NAME}\n";
+    }
+}
