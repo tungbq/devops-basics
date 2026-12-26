@@ -1,0 +1,17 @@
+parameters:
+  - name: appName
+    type: string
+
+jobs:
+  - job: build
+    steps:
+      - script: |
+          mkdir -p "$(Build.ArtifactStagingDirectory)"
+          echo "${{ parameters.appName }} $(Build.BuildNumber)" > "$(Build.ArtifactStagingDirectory)/app.txt"
+        displayName: Build
+
+      - script: test -s "$(Build.ArtifactStagingDirectory)/app.txt"
+        displayName: Test
+
+      - publish: $(Build.ArtifactStagingDirectory)
+        artifact: app

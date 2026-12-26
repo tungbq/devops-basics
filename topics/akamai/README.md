@@ -9,7 +9,7 @@ It acts as an edge platform to deliver content closer to users, reduce latency, 
 > See: [https://www.akamai.com/products](https://www.akamai.com/products)
 
 **Akamai Diagram**
-Akamai edge delivery architecture: TBD
+See [How it fits together](#how-it-fits-together) at the end of this page.
 
 **Official Website of Akamai**
 [https://www.akamai.com/](https://www.akamai.com/)
@@ -49,7 +49,7 @@ Route requests like `/app1`, `/app2` to different origins (e.g., Azure Front Doo
 
 **EdgeWorkers Hello World ⭐**
 Run a basic JavaScript function at the edge with EdgeWorkers.
-See: `akamai/edgeworkers/helloworld` (TBD)
+See: [basics](./basics/)
 
 ### 5. Advanced Topics
 
@@ -57,7 +57,14 @@ See: `akamai/edgeworkers/helloworld` (TBD)
 
 - Use Akamai in front of Azure Front Door
 - Geo-routing and failover between multiple origins
-  See examples: `akamai/azure-integration` (TBD)
+
+**Checklist for Azure behind Akamai**
+
+1. Set the property's [origin server](https://techdocs.akamai.com/property-mgr/docs/origin-server) to your Azure hostname (for example `myapp.azurewebsites.net`).
+2. Send a `Host` header the Azure service accepts: its own hostname, or your custom domain once it is added in Azure.
+3. Use HTTPS from the edge to the origin and verify the origin certificate.
+4. Cache static files at the edge; do not cache responses that depend on the signed-in user.
+5. Restrict the origin so it only accepts traffic from Akamai (IP allow list such as Site Shield, or a secret header that the origin checks).
 
 **Security Features**
 
@@ -71,8 +78,8 @@ See: `akamai/edgeworkers/helloworld` (TBD)
 
 - https://community.akamai.com/customers/s/?language=en_US
 
-**Free Akamai Trial**
-TBD
+**Trying it out**
+The CDN and EdgeWorkers need an Akamai contract. Without one, use the [practice page](./practice/), which models the edge with Nginx.
 
 **Recommended Books**
 N/A

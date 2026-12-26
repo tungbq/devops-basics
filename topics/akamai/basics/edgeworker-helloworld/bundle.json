@@ -1,0 +1,4 @@
+{
+  "edgeworker-version": "0.1",
+  "description": "Hello World: answers /edge-health and adds a response header"
+}
