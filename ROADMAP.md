@@ -42,7 +42,7 @@ These are planned or in-progress based on community demand and industry relevanc
 - [ ] Add comparison guides: Docker vs Podman, Terraform vs OpenTofu, ArgoCD vs FluxCD
 - [ ] Expand practice exercises for existing topics (aim for 5+ exercises each)
 
-### Website (devops-basics.thedevopshub.org)
+### Website (tungbq.github.io/devops-basics)
 
 - [x] MkDocs Material theme setup
 - [ ] Add search functionality
