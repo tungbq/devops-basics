@@ -7,7 +7,10 @@
 
 ### Shell workflow
 
-- N/A
+1. Start the script with `#!/usr/bin/env bash` and `set -euo pipefail`.
+2. Make it executable and run it: `chmod +x script.sh && ./script.sh`.
+3. Check it with `shellcheck script.sh`, and trace it with `bash -x` when it misbehaves.
+4. Run it from cron or CI, and act on its exit code.
 
 ### How it fits together
 
@@ -55,8 +58,21 @@ flowchart LR
 
 ### Shell cheatsheet
 
-- N/A
+```bash
+set -euo pipefail                   # stop on errors, unset variables and failed pipes
+name="${1:-world}"                  # first argument, with a default
+today=$(date +%F)                   # command output into a variable
+for i in 1 2; do echo "$i"; done    # loop
+echo $?                             # exit code of the last command
+
+bash -n script.sh                   # syntax check only
+bash -x script.sh                   # trace each command
+shellcheck script.sh                # find common mistakes
+```
+
+More: https://cmd.tungbq.dev/#bash-scripting
 
 ### Recommended Books
 
-- N/A
+- _The Linux Command Line_ by William Shotts (No Starch Press). Free to read: https://linuxcommand.org/tlcl.php
+- _Learning the bash Shell_ by Cameron Newham and Bill Rosenblatt (O'Reilly).

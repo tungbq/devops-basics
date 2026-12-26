@@ -74,7 +74,7 @@ Cloud-hosted alternative with built-in GitHub/Bitbucket/GitLab integration.
 - [https://github.com/SonarSource/sonar-scanning-examples](https://github.com/SonarSource/sonar-scanning-examples)
 
 **Recommended Books**
-N/A
+No current book stands out for this topic. The official docs are the best next read: https://docs.sonarsource.com/
 
 ### How it fits together
 

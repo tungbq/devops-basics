@@ -57,4 +57,5 @@ flowchart LR
 
 ### Recommended Books
 
-- N/A
+- _Ansible for DevOps_ by Jeff Geerling (Leanpub).
+- _Ansible: Up and Running_ by Bas Meijer, Lorin Hochstein and Rene Moser (O'Reilly).

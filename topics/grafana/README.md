@@ -25,7 +25,8 @@ flowchart LR
 
 ## 2. Prerequisites
 
-- N/A
+- Basic Linux and Docker
+- A data source to query. Prometheus is the usual first one, see [Prometheus](../prometheus/)
 
 ## 3. Installation
 
@@ -53,8 +54,9 @@ flowchart LR
 
 ### Grafana learning resource
 
-- N/A
+- Official tutorials: https://grafana.com/tutorials/
+- Try dashboards in the browser: https://play.grafana.org/
 
 ### Recommended Books
 
-- N/A
+- _Observability with Grafana_ by Rob Chapman and Peter Holmes (Packt).

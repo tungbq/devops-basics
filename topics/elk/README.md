@@ -27,7 +27,9 @@ flowchart LR
 
 ## 2. Prerequisites
 
-- N/A
+- Basic Linux, Docker and YAML
+- A machine with at least 4 GB of free memory for the local lab
+- Some idea of what your application logs look like, especially JSON
 
 ## 3. Installation
 
@@ -56,8 +58,9 @@ flowchart LR
 
 ### ELK learning resource
 
-- N/A
+- Elastic training: https://www.elastic.co/training
+- Elastic documentation: https://www.elastic.co/guide/index.html
 
 ### Recommended Books
 
-- N/A
+- _Elasticsearch in Action_ by Madhusudhan Konda (Manning).

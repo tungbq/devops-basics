@@ -82,7 +82,7 @@ See: [basics](./basics/)
 The CDN and EdgeWorkers need an Akamai contract. Without one, use the [practice page](./practice/), which models the edge with Nginx.
 
 **Recommended Books**
-N/A
+No current book stands out for this topic. The official docs are the best next read: https://techdocs.akamai.com/
 
 ### How it fits together
 

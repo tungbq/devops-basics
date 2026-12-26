@@ -47,7 +47,27 @@ flowchart LR
 
 ### Cloudflare cheatsheet
 
-- N/A
+Check what Cloudflare is doing for a site:
+
+```bash
+dig +short example.com                            # proxied records return Cloudflare addresses
+curl -sI https://example.com | grep -i cf-ray     # present when traffic goes through Cloudflare
+curl -s https://example.com/cdn-cgi/trace         # data centre, HTTP and TLS version
+```
+
+Deploy Workers and Pages with Wrangler:
+
+```bash
+npx wrangler login                  # sign in
+npx wrangler whoami                 # show the account
+npx wrangler init my-worker         # new project
+npx wrangler dev                    # run locally
+npx wrangler deploy                 # publish the Worker
+npx wrangler tail                   # stream live logs
+npx wrangler secret put API_KEY     # store a secret
+npx wrangler rollback               # go back to the previous version
+npx wrangler pages deploy ./dist    # publish a static site to Pages
+```
 
 ### Reference Architecture
 
@@ -55,4 +75,4 @@ flowchart LR
 
 ### Recommended Books
 
-- N/A
+No current book stands out for this topic. The official docs are the best next read: https://developers.cloudflare.com/learning-paths/

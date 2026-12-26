@@ -22,7 +22,9 @@ flowchart LR
 
 ## 2. Prerequisites
 
-- N/A
+- Basic Linux and command line
+- Somewhere to build images: a cloud account, or Docker or VirtualBox on your machine
+- Knowing [Terraform](../terraform/) helps, because both use HCL
 
 ## 3. Installation
 
@@ -44,8 +46,17 @@ flowchart LR
 
 ### Packer cheatsheet
 
-- N/A
+```bash
+packer init .                       # install the plugins the template needs
+packer fmt .                        # format the HCL files
+packer validate .                   # check the template
+packer inspect .                    # list variables and builds
+packer build .                      # build the images
+packer build -var name=web .        # set a variable
+packer build -only=null.demo .      # build one source only (type.name)
+packer plugins installed            # list installed plugins
+```
 
 ### Recommended Books
 
-- N/A
+No current book stands out for this topic. The official docs are the best next read: https://developer.hashicorp.com/packer/docs

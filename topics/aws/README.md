@@ -8,7 +8,8 @@ Amazon Web Services (AWS) is the world’s most comprehensive and broadly adopte
 
 ### AWS Architecture
 
-- N/A
+- AWS Architecture Center, with reference diagrams: https://aws.amazon.com/architecture/
+- Well-Architected Framework: https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html
 
 ### How it fits together
 
@@ -63,4 +64,5 @@ flowchart LR
 
 ### Recommended Books
 
-- N/A
+- _Amazon Web Services in Action_ by Andreas and Michael Wittig (Manning).
+- _AWS Certified Solutions Architect Study Guide_ by Ben Piper and David Clinton (Sybex).

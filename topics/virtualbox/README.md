@@ -67,8 +67,22 @@ flowchart TB
 
 ### VirtualBox Cheatsheet
 
-- N/A
+```bash
+VBoxManage list vms                            # all virtual machines
+VBoxManage list runningvms                     # running ones
+VBoxManage showvminfo <vm>                     # settings of one VM
+VBoxManage startvm <vm> --type headless        # start without a window
+VBoxManage controlvm <vm> acpipowerbutton      # shut down cleanly
+VBoxManage controlvm <vm> poweroff             # pull the plug
+VBoxManage snapshot <vm> take <name>           # save a snapshot
+VBoxManage snapshot <vm> restore <name>        # go back (VM must be off)
+VBoxManage clonevm <vm> --name <copy> --register
+VBoxManage export <vm> -o vm.ova
+VBoxManage import vm.ova
+```
+
+- Manual: https://www.virtualbox.org/manual/
 
 ### Recommended Books
 
-- N/A
+No current book stands out for this topic. The official docs are the best next read: https://www.virtualbox.org/manual/

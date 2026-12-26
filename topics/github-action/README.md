@@ -8,7 +8,11 @@ GitHub Actions is a continuous integration and continuous delivery (CI/CD) platf
 
 ### GitHub Action workflow
 
-- N/A
+1. Add a workflow file under `.github/workflows/`.
+2. Choose the events that start it, such as `push` or `pull_request`.
+3. Each job gets a runner and runs its steps: reusable actions or shell commands.
+4. Jobs run in parallel unless `needs` puts them in order.
+5. Read the result on the pull request. A deploy job can wait for an environment approval.
 
 ### How it fits together
 
@@ -60,4 +64,4 @@ flowchart LR
 
 ### Recommended Books
 
-- N/A
+- _Learning GitHub Actions_ by Brent Laster (O'Reilly).

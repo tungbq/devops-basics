@@ -7,7 +7,11 @@
 
 ### Python workflow
 
-- N/A
+1. Create a virtual environment: `python3 -m venv .venv && source .venv/bin/activate`.
+2. Install the packages you need and list them in `requirements.txt`.
+3. Write the script with command line arguments and meaningful exit codes.
+4. Lint it and test it, for example with `ruff` and `pytest`.
+5. Run it from CI or on a schedule.
 
 ### How it fits together
 
@@ -28,7 +32,8 @@ flowchart LR
 
 ## 2. Prerequisites
 
-- N/A
+- Basic command line
+- No programming experience is needed to start
 
 ## 3. Installation
 
@@ -63,4 +68,5 @@ flowchart LR
 
 ### Recommended Books
 
-- N/A
+- _Automate the Boring Stuff with Python_ by Al Sweigart (No Starch Press). Free to read: https://automatetheboringstuff.com/
+- _Python Crash Course_ by Eric Matthes (No Starch Press).

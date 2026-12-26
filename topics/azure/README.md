@@ -58,4 +58,5 @@ flowchart TB
 
 ### Recommended Books
 
-- N/A
+- _Learn Azure in a Month of Lunches_ by Iain Foulds (Manning).
+- _Exam Ref AZ-104 Microsoft Azure Administrator_ by Harshul Patel and others (Microsoft Press).

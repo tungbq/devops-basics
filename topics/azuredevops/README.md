@@ -7,7 +7,11 @@ It allows organizations to create and improve products at a faster pace than the
 
 ### Azure DevOps workflow
 
-N/A
+1. Plan the work as items in Boards and pick one up.
+2. Branch in Repos, commit, and open a pull request linked to the work item.
+3. Branch policies require a passing build and a reviewer before the merge.
+4. Pipelines build and test the code, then publish one artifact.
+5. Deploy stages promote that same artifact to test and then production, with an approval before production.
 
 ### How it fits together
 

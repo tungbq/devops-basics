@@ -61,4 +61,5 @@ flowchart LR
 
 ### Recommended Books
 
-- N/A
+- _Argo CD: Up and Running_ by Andrew Block and Christian Hernandez (O'Reilly).
+- _GitOps and Kubernetes_ by Billy Yuen, Alexander Matyushentsev, Todd Ekenstam and Jesse Suen (Manning).

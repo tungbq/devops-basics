@@ -65,4 +65,4 @@ flowchart LR
 
 ### Recommended Books
 
-- N/A
+- _Prometheus: Up & Running_ by Julien Pivotto and Brian Brazil (O'Reilly).
