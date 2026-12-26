@@ -1,0 +1,22 @@
+services:
+  proxy:
+    image: nginx:1.28-alpine
+    ports:
+      - "127.0.0.1:7081:80"
+    volumes:
+      - ./conf/proxy.conf:/etc/nginx/conf.d/default.conf:ro
+    depends_on:
+      - app1
+      - app2
+  app1:
+    image: nginx:1.28-alpine
+    environment:
+      APP_NAME: app1
+    volumes:
+      - ./conf/app.conf.template:/etc/nginx/templates/default.conf.template:ro
+  app2:
+    image: nginx:1.28-alpine
+    environment:
+      APP_NAME: app2
+    volumes:
+      - ./conf/app.conf.template:/etc/nginx/templates/default.conf.template:ro

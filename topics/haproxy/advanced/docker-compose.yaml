@@ -1,0 +1,30 @@
+services:
+  haproxy:
+    image: haproxy:3.2-alpine
+    ports:
+      - "127.0.0.1:6082:80"
+      - "127.0.0.1:8404:8404"
+    volumes:
+      - ./conf/haproxy.cfg:/usr/local/etc/haproxy/haproxy.cfg:ro
+    depends_on:
+      - web1
+      - web2
+      - api
+  web1:
+    image: nginx:1.28-alpine
+    environment:
+      APP_NAME: web1
+    volumes:
+      - ./conf/app.conf.template:/etc/nginx/templates/default.conf.template:ro
+  web2:
+    image: nginx:1.28-alpine
+    environment:
+      APP_NAME: web2
+    volumes:
+      - ./conf/app.conf.template:/etc/nginx/templates/default.conf.template:ro
+  api:
+    image: nginx:1.28-alpine
+    environment:
+      APP_NAME: api
+    volumes:
+      - ./conf/app.conf.template:/etc/nginx/templates/default.conf.template:ro

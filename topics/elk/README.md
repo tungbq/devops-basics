@@ -49,7 +49,8 @@ flowchart LR
 
 ### Hands-On Example
 
-- Explore a practical hands-on example in the [ELK hands-on](https://www.elastic.co/guide/en/elasticsearch/reference/current/index.html) for more ELK concepts
+- Ingest pipelines, data streams and lifecycle policies: [advanced/](./advanced/)
+- Reference: [Elasticsearch guide](https://www.elastic.co/guide/en/elasticsearch/reference/current/index.html)
 
 ## 6. More
 

@@ -1,0 +1,12 @@
+{
+  "description": "Split a plain log line into fields",
+  "processors": [
+    {
+      "grok": {
+        "field": "message",
+        "patterns": ["%{IP:client_ip} %{WORD:method} %{URIPATHPARAM:path} %{NUMBER:status:int} %{NUMBER:duration_ms:int}"]
+      }
+    },
+    { "set": { "field": "@timestamp", "value": "{{{_ingest.timestamp}}}", "override": false } }
+  ]
+}

@@ -1,0 +1,24 @@
+rule_files:
+  - rules.yml
+
+evaluation_interval: 5s
+
+tests:
+  - interval: 5s
+    input_series:
+      - series: 'up{job="node", instance="node-exporter:9100"}'
+        values: "1 1 0x6"
+    alert_rule_test:
+      # still inside the "for" period: nothing fires yet
+      - eval_time: 15s
+        alertname: InstanceDown
+        exp_alerts: []
+      - eval_time: 30s
+        alertname: InstanceDown
+        exp_alerts:
+          - exp_labels:
+              severity: critical
+              job: node
+              instance: node-exporter:9100
+            exp_annotations:
+              summary: "node-exporter:9100 of job node is down"

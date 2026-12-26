@@ -1,0 +1,21 @@
+# A single-node lab. Security is switched off to keep the commands short,
+# so the ports are only reachable from your own machine. Do not copy this to production.
+services:
+  elasticsearch:
+    image: docker.elastic.co/elasticsearch/elasticsearch:8.19.0
+    environment:
+      discovery.type: single-node
+      xpack.security.enabled: "false"
+      ES_JAVA_OPTS: -Xms1g -Xmx1g
+    ports:
+      - "127.0.0.1:9200:9200"
+  # Optional web UI: docker compose --profile ui up -d
+  kibana:
+    image: docker.elastic.co/kibana/kibana:8.19.0
+    profiles: [ui]
+    environment:
+      ELASTICSEARCH_HOSTS: http://elasticsearch:9200
+    ports:
+      - "127.0.0.1:5601:5601"
+    depends_on:
+      - elasticsearch
