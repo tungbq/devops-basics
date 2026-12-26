@@ -6,6 +6,19 @@
 
 - Grafana is an open-source platform for monitoring and observability that visualizes metrics, logs, and traces from various data sources.
 
+### How it fits together
+
+Grafana queries data where it lives; it does not store your metrics.
+
+```mermaid
+flowchart LR
+  P[(Prometheus)] --> G[Grafana]
+  L[(Loki)] --> G
+  S[(SQL and cloud sources)] --> G
+  G --> D[Dashboards]
+  G --> A[Alert rules] --> N[Email, chat, on-call]
+```
+
 ### Official website documentation of Grafana
 
 - https://grafana.com/docs/

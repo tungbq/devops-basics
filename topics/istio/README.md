@@ -16,6 +16,18 @@
 ![istio-architecture](https://istio.io/latest/docs/ops/deployment/architecture/arch.svg)
 (Source image: https://istio.io/latest/docs/ops/deployment/architecture/)
 
+### How it fits together
+
+A service mesh: proxies handle traffic between services, a control plane configures them.
+
+```mermaid
+flowchart LR
+  I[istiod control plane] -. config and certificates .-> P1
+  I -. config and certificates .-> P2
+  G[Ingress gateway] --> P1[Proxy + service A]
+  P1 -- mTLS --> P2[Proxy + service B]
+```
+
 ### Official website documentation of Istio
 
 - Visit https://istio.io/latest/

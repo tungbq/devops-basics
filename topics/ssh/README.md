@@ -8,6 +8,17 @@
 - It is most commonly used to remotely log into servers, execute commands, and transfer files (via SCP/SFTP), replacing older insecure protocols like Telnet and rlogin.
 - SSH uses public-key cryptography to authenticate the remote computer and, optionally, to authenticate the user.
 
+### How it fits together
+
+Keys prove identity; one encrypted connection carries shells, files and tunnels.
+
+```mermaid
+flowchart LR
+  L[Your machine: private key] -- encrypted --> B[Bastion: public key]
+  B --> H[Private host]
+  L -. shell, scp, port forward .-> H
+```
+
 ### Official website documentation of SSH
 
 - https://www.openssh.com/

@@ -14,6 +14,19 @@ One of its core features is the Software Catalog, which keeps metadata about ser
 
 - https://backstage.io/docs/
 
+### How it fits together
+
+A developer portal that gives one front door to every service.
+
+```mermaid
+flowchart LR
+  Dev[Developer] --> P[Backstage portal]
+  P --> C[Software catalog] --> Y[(catalog-info.yaml in Git)]
+  P --> T[Templates] --> N[New service repo]
+  P --> D[TechDocs]
+  P --> X[Plugins: CI, Kubernetes, on-call]
+```
+
 ## 2. Prerequisites
 
 For a local standalone installation, review the official Backstage prerequisites before starting:

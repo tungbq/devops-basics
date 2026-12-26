@@ -8,6 +8,20 @@ Docker is a platform designed to make it easier to create, deploy, and run appli
 
 For a deeper understanding, refer to the [Docker Architecture documentation](https://docs.docker.com/get-started/overview/#docker-architecture).
 
+### How it fits together
+
+An image is built from a Dockerfile, stored in a registry, and run as containers.
+
+```mermaid
+flowchart LR
+  F[Dockerfile] -- build --> I[Image]
+  I -- push --> R[(Registry)]
+  R -- pull --> I
+  I -- run --> C[Container]
+  C --- V[(Volume)]
+  C --- N[Network]
+```
+
 ### Official website documentation of docker
 
 - Access the complete [official Docker documentation](https://docs.docker.com) for detailed information and references.

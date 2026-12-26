@@ -75,3 +75,15 @@ Cloud-hosted alternative with built-in GitHub/Bitbucket/GitLab integration.
 
 **Recommended Books**
 N/A
+
+### How it fits together
+
+Analysis in CI ends in a pass or fail quality gate.
+
+```mermaid
+flowchart LR
+  C[Code and tests] --> Sc[Scanner in CI] --> S[SonarQube server] --> DB[(Database)]
+  S --> Q{Quality gate}
+  Q -- pass --> M[Merge]
+  Q -- fail --> F[Fix issues] --> C
+```

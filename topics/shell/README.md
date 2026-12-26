@@ -9,6 +9,18 @@
 
 - N/A
 
+### How it fits together
+
+A shell reads a command line, expands it, and connects programs with pipes.
+
+```mermaid
+flowchart LR
+  I[Command line] --> E[Expand variables and globs] --> C1[command 1]
+  C1 -- stdout pipe --> C2[command 2] --> F[(File)]
+  C1 -- stderr --> T[Terminal or log]
+  C2 --> X[Exit code]
+```
+
 ### Official website documentation of Shell
 
 - https://en.wikipedia.org/wiki/Shell_script

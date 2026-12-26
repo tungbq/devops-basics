@@ -4,6 +4,18 @@
 - See: https://www.atlassian.com/agile
 - Wiki: https://en.wikipedia.org/wiki/Agile_software_development
 
+### How it fits together
+
+Work flows in short loops; each sprint feeds the next.
+
+```mermaid
+flowchart LR
+  B[Product backlog] --> P[Sprint planning] --> S[Sprint 1-2 weeks]
+  S --> D[Daily stand-up] --> S
+  S --> R[Review and demo] --> T[Retrospective] --> P
+  R -- feedback --> B
+```
+
 ## 2. Agile learning resource
 
 - Concept: https://www.simplilearn.com/tutorials/agile-scrum-tutorial/what-is-agile

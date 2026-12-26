@@ -26,6 +26,22 @@ Learn more: https://snyk.io/product/
 
 ---
 
+### How it fits together
+
+Scan code, dependencies, images and IaC as early as possible.
+
+```mermaid
+flowchart LR
+  I[IDE] --> S[Snyk]
+  R[Git repo] --> S
+  C[CI pipeline] --> S
+  S --> Code[Own code]
+  S --> Dep[Dependencies]
+  S --> Img[Container images]
+  S --> IaC[IaC files]
+  S --> F[Findings and fix PRs]
+```
+
 ## 2. Prerequisites
 
 - Basic understanding of software development, dependencies, and build tools (npm, Maven, Docker, etc.).

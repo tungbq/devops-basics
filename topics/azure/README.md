@@ -7,6 +7,19 @@
 The Azure cloud platform is more than 200 products and cloud services designed to help you bring new solutions to life—to solve today’s challenges and create the future. Build, run, and manage applications across multiple clouds, on-premises, and at the edge, with the tools and frameworks of your choice.
 
 
+### How it fits together
+
+How Azure organises resources, from tenant to workload.
+
+```mermaid
+flowchart TB
+  T[Entra ID tenant] --> M[Management groups] --> S[Subscription] --> R[Resource group]
+  R --> N[Virtual network]
+  R --> C[VM, App Service or AKS]
+  R --> D[(Storage and databases)]
+  N --- C --> D
+```
+
 ### Official website documentation of Azure
 
 - https://learn.microsoft.com/en-us/azure/?product=popular

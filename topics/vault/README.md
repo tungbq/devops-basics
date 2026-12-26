@@ -36,6 +36,20 @@ Client ────────►│  │  Auth      │  │  Secret Engines �
 
 - https://developer.hashicorp.com/vault/docs
 
+### How it fits together
+
+Clients authenticate, get a policy-limited token, then read or generate secrets.
+
+```mermaid
+flowchart LR
+  C[App or person] -- authenticate --> A[Auth method] --> T[Token + policies]
+  T --> E[Secrets engines]
+  E --> K[Key-value]
+  E --> D[Dynamic database credentials]
+  E --> Tr[Encryption as a service]
+  E --> L[Audit log]
+```
+
 ## 2. Prerequisites
 
 - Basic Linux command-line skills

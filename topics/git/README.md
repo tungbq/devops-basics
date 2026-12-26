@@ -10,6 +10,17 @@ Git is a free and open source distributed version control system designed to han
 
 - ![Git workflow](https://github.com/kubernetes/community/blob/master/contributors/guide/git_workflow.png)
 
+### How it fits together
+
+Changes move from your files to a shared repository in clear steps.
+
+```mermaid
+flowchart LR
+  W[Working tree] -- git add --> S[Staging area] -- git commit --> L[Local repo] -- git push --> R[(Remote repo)]
+  R -- git fetch --> L
+  L -- git switch or merge --> W
+```
+
 ### Official website documentation of Git
 
 - https://git-scm.com/

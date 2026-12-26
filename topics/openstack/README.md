@@ -8,6 +8,20 @@ OpenStack is a cloud operating system that controls large pools of compute, stor
 
 For a deeper understanding, refer to the [Openstack Architecture documentation](https://www.openstack.org/openstack-map).
 
+### How it fits together
+
+Separate services that together form a private cloud.
+
+```mermaid
+flowchart TB
+  U[User or Horizon dashboard] --> K[Keystone: identity]
+  K --> N[Nova: compute]
+  N --> G[Glance: images]
+  N --> Ne[Neutron: network]
+  N --> C[Cinder: block storage]
+  S[Swift: object storage] -.- K
+```
+
 ### Official website documentation of Openstack
 
 - Access the complete [Official Openstack documentation](https://docs.openstack.org/2023.2/) for detailed information and references.

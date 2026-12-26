@@ -5,6 +5,17 @@
 - Architecture Center: https://aws.amazon.com/architecture
 - AWS official youtube channel: [This is my architecture series](https://youtube.com/playlist?list=PLhr1KZpdzukdeX8mQ2qO73bg6UKQHYsHb&si=ztggdByRdqW9tKvl)
 
+### How it fits together
+
+Reference architectures share the same layers, whatever the cloud.
+
+```mermaid
+flowchart TB
+  U[Users] --> E[Edge: DNS, CDN, WAF] --> L[Load balancer] --> C[Compute] --> D[(Data)]
+  C --> Q[Queue] --> W[Workers] --> D
+  O[Observability, identity, automation] -.- C
+```
+
 ## 2. Azure Architecture Center
 
 - Architecture Center: https://learn.microsoft.com/en-us/azure/architecture/

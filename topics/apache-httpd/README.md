@@ -28,6 +28,18 @@ Source: https://en.wikipedia.org/wiki/Apache_HTTP_Server
 
 ---
 
+### How it fits together
+
+A request is matched to a virtual host, then served from files or proxied.
+
+```mermaid
+flowchart LR
+  U[Client] --> L[Listen port] --> V[VirtualHost]
+  V --> F[Static files]
+  V --> X[mod_proxy] --> A[Application]
+  V --> G[Access and error logs]
+```
+
 ## 2. Prerequisites
 
 - Basic knowledge of web server technologies.

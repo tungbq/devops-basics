@@ -25,6 +25,17 @@
 - [https://help.probely.com/en/](https://help.probely.com/en/)
 - [https://snyk.io/product/dast-api-web/](https://snyk.io/product/dast-api-web/)
 
+### How it fits together
+
+DAST tests the running application from the outside, like an attacker.
+
+```mermaid
+flowchart LR
+  B[Build] --> D[Deploy to test environment] --> S[DAST scanner]
+  S -- HTTP requests --> A[Running app]
+  A -- responses --> S --> R[Report] --> G{Gate release}
+```
+
 ## 2. Getting Started
 
 - https://help.probely.com/en/articles/9385585-getting-started-with-snyk-api-web

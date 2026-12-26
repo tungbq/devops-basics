@@ -8,6 +8,18 @@ GitLab CI/CD is a software development tool that allows organizations to impleme
 
 - N/A
 
+### How it fits together
+
+A pipeline is a series of stages executed by runners.
+
+```mermaid
+flowchart LR
+  C[Commit or merge request] --> Y[.gitlab-ci.yml] --> B[build] --> T[test] --> D[deploy]
+  R[GitLab Runner] -.- B
+  B --> A[(Artifacts and registry)]
+  D --> E[Environments]
+```
+
 ### Official website documentation of Gitlab CI
 
 - https://docs.gitlab.com/ (CI/CD page)

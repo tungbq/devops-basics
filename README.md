@@ -44,6 +44,35 @@ For a deeper understanding, please refer to the definition from the big company:
 - ➡️ [roadmap.sh/devops](https://roadmap.sh/devops)
 - ➡️ [DevOps toolchain](https://en.wikipedia.org/wiki/DevOps_toolchain)
 
+## The DevOps map :world_map:
+
+Every topic in this repo has a place here. What you observe in production feeds the next round of planning.
+
+```mermaid
+flowchart TB
+  subgraph DEV[1. Build it]
+    direction TB
+    P[Plan: Agile, coding practice] --> C[Code: Git, Python, Shell, Groovy, SQL]
+    C --> B[CI: Jenkins, GitHub Actions, GitLab CI, Azure DevOps]
+    B --> S[Secure: Trivy, Snyk, Snyk DAST, SonarQube, Vault]
+    S --> R[Package: Docker, Helm, Packer]
+  end
+  subgraph OPS[2. Ship and run it]
+    direction TB
+    D[Deploy: Argo CD, FluxCD, Ansible] --> O[Orchestrate: Kubernetes, Istio, Kafka, microservices]
+    O --> W[Serve: Nginx, HAProxy, Apache, Tomcat, IIS, Cloudflare, Akamai]
+    W --> M[Observe: Prometheus, Grafana, ELK, Dynatrace]
+  end
+  subgraph BASE[3. What it runs on]
+    direction TB
+    Cl[Cloud: AWS, Azure, GCP, OpenStack, VirtualBox]
+    I[Provision: Terraform, OpenTofu, SSH]
+    A[Design: architecture, Backstage portal]
+  end
+  DEV -- release --> OPS
+  OPS -- runs on --> BASE
+```
+
 ## DevOps topics 🔥
 
 We cover a wide range of DevOps topics in our content library, explore them under [**topics**](./topics/). You can also refer to [**roadmap.sh/devops**](https://roadmap.sh/devops) to see where each topic fits in the toolchain

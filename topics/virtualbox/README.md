@@ -14,6 +14,19 @@
 
 ---
 
+### How it fits together
+
+A hypervisor runs whole guest operating systems on your computer.
+
+```mermaid
+flowchart TB
+  H[Host hardware] --> O[Host OS] --> V[VirtualBox hypervisor]
+  V --> G1[Guest VM 1]
+  V --> G2[Guest VM 2]
+  G1 --- N[Virtual network: NAT, bridged, host-only]
+  G1 --- S[(Snapshots)]
+```
+
 ## 2. Prerequisites
 
 - Familiarity with operating systems (Linux/Windows/macOS).

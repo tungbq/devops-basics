@@ -9,6 +9,19 @@
 
 - N/A
 
+### How it fits together
+
+How Python glues DevOps tools together.
+
+```mermaid
+flowchart LR
+  S[Script] --> L[Standard library]
+  S --> V[venv + pip packages]
+  S --> C[Run CLI tools]
+  S --> A[Call APIs and cloud SDKs]
+  S --> T[Tests in CI]
+```
+
 ### Official website documentation of Python
 
 - https://www.python.org/doc/

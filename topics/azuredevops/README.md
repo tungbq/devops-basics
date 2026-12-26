@@ -9,6 +9,16 @@ It allows organizations to create and improve products at a faster pace than the
 
 N/A
 
+### How it fits together
+
+One product covering the path from work item to deployment.
+
+```mermaid
+flowchart LR
+  B[Boards] --> R[Repos] --> P[Pipelines: build and test] --> A[Artifacts] --> D[Deploy stages]
+  T[Test Plans] -.- P
+```
+
 ### Official website documentation of Azure DevOps
 
 - https://learn.microsoft.com/en-us/azure/devops

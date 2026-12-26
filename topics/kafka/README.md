@@ -17,6 +17,22 @@
 
 - [Apache Kafka Documentation](https://kafka.apache.org/documentation/)
 
+### How it fits together
+
+Producers append to partitioned topics; consumer groups read at their own pace.
+
+```mermaid
+flowchart LR
+  P[Producers] --> T
+  subgraph Broker cluster
+    T[Topic] --> P0[Partition 0]
+    T --> P1[Partition 1]
+  end
+  P0 --> C1[Consumer 1]
+  P1 --> C2[Consumer 2]
+  C1 -.- G[Consumer group: offsets]
+```
+
 ## 2. Prerequisites
 
 - Basic Linux command line skills

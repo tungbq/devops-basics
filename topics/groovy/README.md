@@ -9,6 +9,17 @@
 
 - N/A
 
+### How it fits together
+
+A JVM scripting language, best known in DevOps through Jenkinsfiles.
+
+```mermaid
+flowchart LR
+  S[Groovy script] --> C[Groovy compiler] --> B[JVM bytecode] --> J[Runs on the JVM]
+  S --> P[Jenkinsfile and shared libraries]
+  L[Java libraries] -.- J
+```
+
 ### Official website documentation of Groovy
 
 - https://groovy-lang.org/documentation.html
