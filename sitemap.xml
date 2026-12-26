@@ -1,691 +1,691 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
-         <loc>https://devops-basics.thedevopshub.org/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/CONTRIBUTING/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/CONTRIBUTING/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/GOODREAD/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/GOODREAD/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/ROADMAP/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/ROADMAP/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/getting-started/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/getting-started/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/projects/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/projects/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/projects/ci-cd-observability/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/projects/ci-cd-observability/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/agile/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/agile/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/agile/basics/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/agile/basics/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/agile/practice/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/agile/practice/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/akamai/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/akamai/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/akamai/basics/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/akamai/basics/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/akamai/practice/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/akamai/practice/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/ansible/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/ansible/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/ansible/advanced/projects/sample_project/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/ansible/advanced/projects/sample_project/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/ansible/advanced/projects/sample_project/roles/sample_role/handlers/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/ansible/advanced/projects/sample_project/roles/sample_role/handlers/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/ansible/advanced/projects/sample_project/roles/sample_role/templates/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/ansible/advanced/projects/sample_project/roles/sample_role/templates/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/ansible/basics/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/ansible/basics/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/ansible/basics/helloworld/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/ansible/basics/helloworld/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/ansible/practice/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/ansible/practice/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/apache-httpd/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/apache-httpd/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/apache-httpd/basics/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/apache-httpd/basics/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/apache-httpd/practice/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/apache-httpd/practice/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/apachetomcat/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/apachetomcat/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/apachetomcat/basics/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/apachetomcat/basics/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/apachetomcat/practice/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/apachetomcat/practice/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/architecture/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/architecture/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/architecture/practice/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/architecture/practice/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/argocd/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/argocd/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/argocd/basics/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/argocd/basics/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/argocd/practice/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/argocd/practice/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/aws/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/aws/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/aws/basics/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/aws/basics/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/aws/practice/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/aws/practice/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/azure/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/azure/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/azure/basics/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/azure/basics/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/azure/practice/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/azure/practice/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/azuredevops/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/azuredevops/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/azuredevops/advanced/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/azuredevops/advanced/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/azuredevops/practice/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/azuredevops/practice/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/azuredevops/practice/azure-webapp-deploy/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/azuredevops/practice/azure-webapp-deploy/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/backstage/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/backstage/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/backstage/basics/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/backstage/basics/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/backstage/practice/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/backstage/practice/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/cloudflare/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/cloudflare/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/cloudflare/basics/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/cloudflare/basics/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/cloudflare/practice/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/cloudflare/practice/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/coding/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/coding/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/coding/practice/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/coding/practice/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/coding/practice/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/coding/practice/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/docker/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/docker/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/docker/advanced/python-sample/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/docker/advanced/python-sample/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/docker/basics/top-docker-cmd/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/docker/basics/top-docker-cmd/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/docker/practice/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/docker/practice/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/dynatrace/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/dynatrace/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/dynatrace/basics/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/dynatrace/basics/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/dynatrace/practice/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/dynatrace/practice/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/elk/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/elk/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/elk/advanced/REAMDE/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/elk/advanced/REAMDE/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/elk/basics/helloworld/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/elk/basics/helloworld/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/elk/basics/helloworld/elasalert/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/elk/basics/helloworld/elasalert/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/elk/basics/helloworld/metric-beat/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/elk/basics/helloworld/metric-beat/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/elk/basics/helloworld/metric-beat/ubuntu_host_on_docker/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/elk/basics/helloworld/metric-beat/ubuntu_host_on_docker/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/elk/practice/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/elk/practice/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/fluxcd/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/fluxcd/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/fluxcd/basics/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/fluxcd/basics/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/fluxcd/practice/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/fluxcd/practice/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/gcp/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/gcp/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/gcp/basics/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/gcp/basics/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/gcp/practice/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/gcp/practice/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/git/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/git/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/git/TIPS/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/git/TIPS/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/git/basics/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/git/basics/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/git/practice/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/git/practice/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/github-action/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/github-action/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/github-action/basics/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/github-action/basics/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/github-action/practice/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/github-action/practice/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/gitlabci/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/gitlabci/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/gitlabci/advanced/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/gitlabci/advanced/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/gitlabci/practice/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/gitlabci/practice/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/grafana/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/grafana/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/grafana/basics/helloworld/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/grafana/basics/helloworld/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/grafana/practice/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/grafana/practice/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/groovy/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/groovy/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/groovy/basics/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/groovy/basics/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/groovy/practice/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/groovy/practice/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/haproxy/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/haproxy/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/haproxy/advanced/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/haproxy/advanced/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/haproxy/basics/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/haproxy/basics/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/haproxy/practice/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/haproxy/practice/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/helm/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/helm/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/helm/advanced/hands-on/deploy-jenkins/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/helm/advanced/hands-on/deploy-jenkins/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/helm/basics/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/helm/basics/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/helm/practice/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/helm/practice/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/iis/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/iis/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/iis/basics/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/iis/basics/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/iis/practice/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/iis/practice/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/istio/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/istio/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/istio/basics/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/istio/basics/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/istio/practice/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/istio/practice/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/jenkins/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/jenkins/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/jenkins/advanced/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/jenkins/advanced/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/jenkins/basics/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/jenkins/basics/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/jenkins/basics/deploy/docker-compose/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/jenkins/basics/deploy/docker-compose/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/jenkins/practice/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/jenkins/practice/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/k8s/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/k8s/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/k8s/advanced/play-around/install-jenkins/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/k8s/advanced/play-around/install-jenkins/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/k8s/basics/beginner/GOOD-READ/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/k8s/basics/beginner/GOOD-READ/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/k8s/practice/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/k8s/practice/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/kafka/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/kafka/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/kafka/basics/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/kafka/basics/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/kafka/practice/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/kafka/practice/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/microservices/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/microservices/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/microservices/basics/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/microservices/basics/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/microservices/practice/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/microservices/practice/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/nginx/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/nginx/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/nginx/advanced/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/nginx/advanced/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/nginx/basics/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/nginx/basics/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/nginx/practice/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/nginx/practice/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/openstack/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/openstack/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/openstack/basics/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/openstack/basics/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/openstack/practice/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/openstack/practice/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/opentofu/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/opentofu/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/opentofu/basics/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/opentofu/basics/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/opentofu/practice/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/opentofu/practice/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/packer/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/packer/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/packer/basics/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/packer/basics/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/packer/practice/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/packer/practice/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/prometheus/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/prometheus/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/prometheus/advanced/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/prometheus/advanced/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/prometheus/practice/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/prometheus/practice/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/python/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/python/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/python/advanced/examples/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/python/advanced/examples/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/python/practice/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/python/practice/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/shell/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/shell/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/shell/advanced/examples/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/shell/advanced/examples/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/shell/advanced/excercise/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/shell/advanced/excercise/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/shell/practice/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/shell/practice/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/snyk/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/snyk/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/snyk/basics/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/snyk/basics/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/snyk/practice/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/snyk/practice/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/snykdast/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/snykdast/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/snykdast/practice/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/snykdast/practice/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/sonarqube/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/sonarqube/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/sonarqube/basics/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/sonarqube/basics/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/sonarqube/practice/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/sonarqube/practice/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/sql/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/sql/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/sql/mysql-advanced/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/sql/mysql-advanced/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/sql/basics/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/sql/basics/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/sql/practice/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/sql/practice/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/ssh/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/ssh/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/ssh/advanced/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/ssh/advanced/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/ssh/basics/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/ssh/basics/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/ssh/practice/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/ssh/practice/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/terraform/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/terraform/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/terraform/advanced/terraform-up-and-running/practice-scripts/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/terraform/advanced/terraform-up-and-running/practice-scripts/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/terraform/basics/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/terraform/basics/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/terraform/practice/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/terraform/practice/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/trivy/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/trivy/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/trivy/basics/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/trivy/basics/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/trivy/practice/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/trivy/practice/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/vault/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/vault/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/vault/basics/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/vault/basics/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/vault/practice/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/vault/practice/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/virtualbox/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/virtualbox/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/virtualbox/basics/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/virtualbox/basics/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/topics/virtualbox/practice/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/topics/virtualbox/practice/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/troubleshooting/common-issues/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/troubleshooting/common-issues/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/troubleshooting/k8s-notes/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/troubleshooting/k8s-notes/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/troubleshooting/installation/groovy-with-sdk-missing-java/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/troubleshooting/installation/groovy-with-sdk-missing-java/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
     <url>
-         <loc>https://devops-basics.thedevopshub.org/troubleshooting/installation/jenkins-pod-issues/</loc>
-         <lastmod>2026-12-25</lastmod>
+         <loc>https://tungbq.github.io/devops-basics/troubleshooting/installation/jenkins-pod-issues/</loc>
+         <lastmod>2026-12-26</lastmod>
     </url>
 </urlset>
