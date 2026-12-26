@@ -56,7 +56,10 @@ flowchart LR
 
 ## 5. Beyond the Basics
 
-- TODO
+- Partitions, consumer groups and lag: steps 5 and 6 of the [basics](./basics/)
+- [Kafka Connect](https://kafka.apache.org/documentation/#connect): move data between Kafka and databases or storage without writing code
+- [Kafka Streams](https://kafka.apache.org/documentation/streams/): process events as they arrive
+- [Design notes](https://kafka.apache.org/documentation/#design): replication, delivery guarantees and log compaction
 
 ## 6. More...
 

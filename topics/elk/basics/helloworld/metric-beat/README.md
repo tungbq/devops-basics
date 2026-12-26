@@ -9,4 +9,4 @@ docker compose up -d
 
 # Deploy altenatives method
 - See: wsl2_ubuntu
-- See also: ubuntu_host_on_docker (WIP)
+- See also: [ubuntu_host_on_docker](./ubuntu_host_on_docker/): Metricbeat installed on an Ubuntu container

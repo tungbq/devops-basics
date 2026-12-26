@@ -119,8 +119,8 @@ resource "aws_security_group" "terramino_instance" {
   }
 
 
-  # Tmp workaround - Allow instance to reachout to the internet to start HTTP service
-  # TODO: Handle in VPC scope
+  # Lets the instances reach the internet to install and start the HTTP service.
+  # In production, put them in private subnets and route outbound traffic through a NAT gateway.
   egress {
     from_port   = 0
     to_port     = 0

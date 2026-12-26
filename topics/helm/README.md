@@ -59,4 +59,5 @@ flowchart LR
 
 ### Recommended Books
 
-- TODO
+- [Learning Helm](https://www.oreilly.com/library/view/learning-helm/9781492083641/) (Butcher, Farina, Dolitsky)
+- [Managing Kubernetes Resources Using Helm](https://www.packtpub.com/en-us/product/managing-kubernetes-resources-using-helm-9781803242897) (Block, Dewey)

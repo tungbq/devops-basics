@@ -1,57 +1,75 @@
 ## Kafka Basics
 
-Here's a basic "Hello World" example for Apache Kafka using Docker and Docker Compose. This will set up a Kafka broker and a Zookeeper instance, allowing you to produce and consume messages.
+Run a single Kafka broker with Docker Compose, send messages, read them back, then see how partitions and consumer groups share the work.
 
-### 1. Create a `docker-compose.yml` File
+### 1. Start Kafka
 
-Create a [docker-compose.yml](./docker-compose.yml) file that defines the services for Zookeeper and Kafka.
-
-### 2. Start Kafka and Zookeeper
-
-Run the following command to start the Kafka and Zookeeper containers:
+[docker-compose.yml](./docker-compose.yml) runs the official `apache/kafka` image.
 
 ```bash
-cd devops-basics/topics/kafka/basic
-docker-compose up -d
+cd devops-basics/topics/kafka/basics
+docker compose up -d
 ```
 
-This command will start Zookeeper and Kafka in the background.
+Kafka's command line tools are inside the container, in `/opt/kafka/bin`. Give the broker a few seconds to start.
 
-### 3. Create a Kafka Topic
-
-Once the containers are running, create a Kafka topic named `helloworld`.
+### 2. Create a topic
 
 ```bash
-docker exec kafka kafka-topics.sh --create --topic helloworld --bootstrap-server localhost:9092 --partitions 1 --replication-factor 1
+docker exec kafka /opt/kafka/bin/kafka-topics.sh --bootstrap-server localhost:9092 \
+  --create --topic helloworld --partitions 1 --replication-factor 1
 ```
 
-### 4. Produce Messages to the Kafka Topic
-
-To send a message to the `helloworld` topic:
+### 3. Produce messages
 
 ```bash
-docker exec -it kafka kafka-console-producer.sh --topic helloworld --bootstrap-server localhost:9092
+docker exec -it kafka /opt/kafka/bin/kafka-console-producer.sh --bootstrap-server localhost:9092 --topic helloworld
 ```
 
-Type a message (e.g., `Hello, Kafka!`) and press Enter. This sends the message to the Kafka topic.
+Type a message, for example `Hello, Kafka!`, and press Enter. Leave with Ctrl+C.
 
-### 5. Consume Messages from the Kafka Topic
-
-To read the message from the `helloworld` topic:
+### 4. Consume messages
 
 ```bash
-docker exec -it kafka kafka-console-consumer.sh --topic helloworld --bootstrap-server localhost:9092 --from-beginning
+docker exec -it kafka /opt/kafka/bin/kafka-console-consumer.sh --bootstrap-server localhost:9092 \
+  --topic helloworld --from-beginning
 ```
 
-You should see the message you produced earlier.
+You see the message you sent. Leave with Ctrl+C.
 
-### 6. Cleanup
+### 5. Partitions and consumer groups
 
-To stop and remove the Kafka and Zookeeper containers, run:
+A topic with three partitions can be read by up to three consumers of one group at the same time.
 
 ```bash
-cd devops-basics/topics/kafka/basic
-docker-compose down
+docker exec kafka /opt/kafka/bin/kafka-topics.sh --bootstrap-server localhost:9092 \
+  --create --topic orders --partitions 3 --replication-factor 1
+
+# messages with the same key always go to the same partition
+printf 'alice:order-1\nbob:order-2\nalice:order-3\ncarol:order-4\n' | docker exec -i kafka \
+  /opt/kafka/bin/kafka-console-producer.sh --bootstrap-server localhost:9092 --topic orders \
+  --property parse.key=true --property key.separator=:
+
+docker exec kafka /opt/kafka/bin/kafka-console-consumer.sh --bootstrap-server localhost:9092 \
+  --topic orders --group billing --from-beginning --timeout-ms 10000 \
+  --property print.key=true --property print.partition=true
 ```
 
-This basic setup allows you to get hands-on experience with Kafka using Docker and Docker Compose. You can extend this setup to explore more advanced Kafka features.
+Both `alice` orders are in the same partition, in the order they were sent. The consumer stops by itself after 10 seconds without new messages.
+
+### 6. Offsets and lag
+
+Kafka remembers how far each group has read:
+
+```bash
+docker exec kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 \
+  --describe --group billing
+```
+
+`LAG` is 0 because the group read everything. Send more messages, describe the group again and the lag goes up. A second group, for example `--group shipping`, reads all messages again from its own offsets.
+
+### 7. Clean up
+
+```bash
+docker compose down
+```

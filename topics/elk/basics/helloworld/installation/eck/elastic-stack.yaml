@@ -1,0 +1,23 @@
+# Elasticsearch and Kibana, managed by the ECK operator. A single node, for learning.
+apiVersion: elasticsearch.k8s.elastic.co/v1
+kind: Elasticsearch
+metadata:
+  name: demo
+spec:
+  version: 8.19.0
+  nodeSets:
+    - name: default
+      count: 1
+      config:
+        # avoids changing kernel settings on your machine; do not use in production
+        node.store.allow_mmap: false
+---
+apiVersion: kibana.k8s.elastic.co/v1
+kind: Kibana
+metadata:
+  name: demo
+spec:
+  version: 8.19.0
+  count: 1
+  elasticsearchRef:
+    name: demo

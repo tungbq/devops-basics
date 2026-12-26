@@ -2,7 +2,7 @@
 
 ### Overview
 
-- The leading open source automation server, Nginx provides hundreds of plugins to support building, deploying and automating any project.
+- Nginx is an open source web server, also widely used as a reverse proxy, load balancer and content cache.
 
 ### Nginx workflow
 
@@ -36,7 +36,13 @@ flowchart LR
 
 ### Install Nginx with Docker
 
-- TODO
+```bash
+docker run -d --name my-nginx -p 8081:80 nginx:alpine
+curl http://localhost:8081
+docker rm -f my-nginx   # clean up
+```
+
+- Image options: https://hub.docker.com/_/nginx
 
 ## 4. Basics of Nginx
 
