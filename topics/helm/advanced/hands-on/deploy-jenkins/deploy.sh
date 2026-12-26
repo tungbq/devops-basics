@@ -21,7 +21,8 @@ kubectl get pv
 # Create a service account
 kubectl apply -f jenkins-sa.yaml
 
-# Update the values manually: Done. TODO: Automate this step
+# jenkins-values.yaml already holds our changes to the chart's defaults.
+# Compare with the current defaults: helm show values jenkinsci/jenkins
 
 # Deploy
 log "Start deploying..."

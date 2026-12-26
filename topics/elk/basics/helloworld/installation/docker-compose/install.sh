@@ -21,7 +21,7 @@ cd "$WS_ABS_PATH" || exit
 
 # Clone source code if it doesn't exist
 if [ ! -d "docker-elk" ]; then
-  git clone git@github.com:deviantony/docker-elk.git
+  git clone https://github.com/deviantony/docker-elk.git
 fi
 
 # Change to the docker-elk directory
