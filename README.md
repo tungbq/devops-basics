@@ -49,28 +49,37 @@ For a deeper understanding, please refer to the definition from the big company:
 Every topic in this repo has a place here. What you observe in production feeds the next round of planning.
 
 ```mermaid
+%%{init: {"themeVariables": {"fontSize": "24px"}}}%%
 flowchart TB
-  subgraph DEV[1. Build it]
-    direction TB
-    P[Plan: Agile, coding practice] --> C[Code: Git, Python, Shell, Groovy, SQL]
-    C --> B[CI: Jenkins, GitHub Actions, GitLab CI, Azure DevOps]
-    B --> S[Secure: Trivy, Snyk, Snyk DAST, SonarQube, Vault]
-    S --> R[Package: Docker, Helm, Packer]
+  subgraph PLAN["1. Plan and code"]
+    direction LR
+    PLAN0["Agile"] ~~~ PLAN1["Architecture"] ~~~ PLAN2["Coding"] ~~~ PLAN3["Git"] ~~~ PLAN4["Python"] ~~~ PLAN5["Shell"] ~~~ PLAN6["Groovy"] ~~~ PLAN7["SQL"]
   end
-  subgraph OPS[2. Ship and run it]
-    direction TB
-    D[Deploy: Argo CD, FluxCD, Ansible] --> O[Orchestrate: Kubernetes, Istio, Kafka, microservices]
-    O --> W[Serve: Nginx, HAProxy, Apache, Tomcat, IIS, Cloudflare, Akamai]
-    W --> M[Observe: Prometheus, Grafana, ELK, Dynatrace]
+  subgraph CI["2. Build and check"]
+    direction LR
+    CI0["Jenkins"] ~~~ CI1["GitHub<br/>Actions"] ~~~ CI2["GitLab CI"] ~~~ CI3["Azure<br/>DevOps"] ~~~ CI4["SonarQube"] ~~~ CI5["Trivy"] ~~~ CI6["Snyk"] ~~~ CI7["Snyk<br/>DAST"] ~~~ CI8["Packer"]
   end
-  subgraph BASE[3. What it runs on]
-    direction TB
-    Cl[Cloud: AWS, Azure, GCP, OpenStack, VirtualBox]
-    I[Provision: Terraform, OpenTofu, SSH]
-    A[Design: architecture, Backstage portal]
+  subgraph SHIP["3. Package and deploy"]
+    direction LR
+    SHIP0["Docker"] ~~~ SHIP1["Helm"] ~~~ SHIP2["Argo CD"] ~~~ SHIP3["FluxCD"] ~~~ SHIP4["Ansible"] ~~~ SHIP5["Terraform"] ~~~ SHIP6["OpenTofu"] ~~~ SHIP7["Vault"]
   end
-  DEV -- release --> OPS
-  OPS -- runs on --> BASE
+  subgraph RUN["4. Run and serve"]
+    direction LR
+    RUN0["Kubernetes"] ~~~ RUN1["Istio"] ~~~ RUN2["Kafka"] ~~~ RUN3["Micro-<br/>services"] ~~~ RUN4["Nginx"] ~~~ RUN5["HAProxy"] ~~~ RUN6["Apache"] ~~~ RUN7["Tomcat"] ~~~ RUN8["IIS"]
+  end
+  subgraph BASE["5. Infrastructure and edge"]
+    direction LR
+    BASE0["AWS"] ~~~ BASE1["Azure"] ~~~ BASE2["GCP"] ~~~ BASE3["OpenStack"] ~~~ BASE4["VirtualBox"] ~~~ BASE5["SSH"] ~~~ BASE6["Cloudflare"] ~~~ BASE7["Akamai"]
+  end
+  subgraph SEE["6. Observe and improve"]
+    direction LR
+    SEE0["Prometheus"] ~~~ SEE1["Grafana"] ~~~ SEE2["ELK"] ~~~ SEE3["Dynatrace"] ~~~ SEE4["Backstage"]
+  end
+  PLAN -- commit --> CI
+  CI -- release --> SHIP
+  SHIP -- roll out --> RUN
+  RUN -- runs on --> BASE
+  BASE -- signals --> SEE
 ```
 
 ## DevOps topics 🔥
