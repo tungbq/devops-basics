@@ -1,17 +1,17 @@
 ---
 - name: Check CPU and RAM usage
   hosts: localhost
-  gather_facts: yes
+  gather_facts: true
   tasks:
-    - name: Get system stats
-      stat:
-        path: "/proc/{{ item }}/"
-      loop:
-        - "cpuinfo"
-        - "meminfo"
+    - name: Read memory details
+      ansible.builtin.slurp:
+        src: /proc/meminfo
+      register: meminfo
 
-    - name: Print system stats
-      debug:
-        var: item.stat.content
-      with_items: "{{ ansible_loop }}"
-      when: item.stat.exists
+    - name: Print CPU and memory
+      ansible.builtin.debug:
+        msg:
+          - "CPU cores: {{ ansible_facts['processor_vcpus'] }}"
+          - "Load average: {{ lookup('ansible.builtin.file', '/proc/loadavg') }}"
+          - "{{ (meminfo.content | b64decode).splitlines()[0] }}"
+          - "{{ (meminfo.content | b64decode).splitlines()[2] }}"

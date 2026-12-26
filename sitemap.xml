@@ -61,6 +61,10 @@
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
+         <loc>https://devops.tungbq.dev/topics/ansible/advanced/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
          <loc>https://devops.tungbq.dev/topics/ansible/advanced/projects/sample_project/</loc>
          <lastmod>2026-12-26</lastmod>
     </url>
@@ -161,6 +165,10 @@
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
+         <loc>https://devops.tungbq.dev/topics/azuredevops/basics/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
          <loc>https://devops.tungbq.dev/topics/azuredevops/practice/</loc>
          <lastmod>2026-12-26</lastmod>
     </url>
@@ -209,7 +217,15 @@
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
+         <loc>https://devops.tungbq.dev/topics/docker/advanced/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
          <loc>https://devops.tungbq.dev/topics/docker/advanced/python-sample/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
+         <loc>https://devops.tungbq.dev/topics/docker/basics/</loc>
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
@@ -238,6 +254,10 @@
     </url>
     <url>
          <loc>https://devops.tungbq.dev/topics/elk/advanced/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
+         <loc>https://devops.tungbq.dev/topics/elk/basics/</loc>
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
@@ -321,11 +341,19 @@
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
+         <loc>https://devops.tungbq.dev/topics/gitlabci/basics/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
          <loc>https://devops.tungbq.dev/topics/gitlabci/practice/</loc>
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
          <loc>https://devops.tungbq.dev/topics/grafana/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
+         <loc>https://devops.tungbq.dev/topics/grafana/basics/</loc>
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
@@ -366,6 +394,10 @@
     </url>
     <url>
          <loc>https://devops.tungbq.dev/topics/helm/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
+         <loc>https://devops.tungbq.dev/topics/helm/advanced/</loc>
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
@@ -429,7 +461,15 @@
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
+         <loc>https://devops.tungbq.dev/topics/k8s/advanced/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
          <loc>https://devops.tungbq.dev/topics/k8s/advanced/play-around/install-jenkins/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
+         <loc>https://devops.tungbq.dev/topics/k8s/basics/</loc>
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
@@ -525,6 +565,10 @@
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
+         <loc>https://devops.tungbq.dev/topics/prometheus/basics/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
          <loc>https://devops.tungbq.dev/topics/prometheus/practice/</loc>
          <lastmod>2026-12-26</lastmod>
     </url>
@@ -533,7 +577,15 @@
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
+         <loc>https://devops.tungbq.dev/topics/python/advanced/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
          <loc>https://devops.tungbq.dev/topics/python/advanced/examples/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
+         <loc>https://devops.tungbq.dev/topics/python/basics/</loc>
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
@@ -545,11 +597,19 @@
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
+         <loc>https://devops.tungbq.dev/topics/shell/advanced/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
          <loc>https://devops.tungbq.dev/topics/shell/advanced/examples/</loc>
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
          <loc>https://devops.tungbq.dev/topics/shell/advanced/excercise/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
+         <loc>https://devops.tungbq.dev/topics/shell/basics/</loc>
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
@@ -622,6 +682,10 @@
     </url>
     <url>
          <loc>https://devops.tungbq.dev/topics/terraform/</loc>
+         <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
+         <loc>https://devops.tungbq.dev/topics/terraform/advanced/</loc>
          <lastmod>2026-12-26</lastmod>
     </url>
     <url>
