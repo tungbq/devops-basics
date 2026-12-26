@@ -2,7 +2,7 @@
 
 A plain Ubuntu container with Metricbeat installed from Elastic's package repository, the way you would install it on a server. It reports CPU, memory, network, disk and filesystem metrics.
 
-Start Elasticsearch first, for example with the [docker-compose installation](../../installation/docker-compose/).
+Start Elasticsearch first, for example with the [docker-compose installation](https://github.com/tungbq/devops-basics/tree/main/topics/elk/basics/helloworld/installation/docker-compose).
 
 ```bash
 docker build -t metricbeat-ubuntu .

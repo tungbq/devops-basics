@@ -24,7 +24,7 @@ kubectl port-forward service/demo-kb-http 5601
 
 Open https://localhost:5601 (the certificate is self-signed).
 
-The scripts in [installation/helm](./installation/helm/) use Elastic's older Helm charts, which are no longer developed.
+The scripts in [installation/helm](https://github.com/tungbq/devops-basics/tree/main/topics/elk/basics/helloworld/installation/helm) use Elastic's older Helm charts, which are no longer developed.
 
 # Practice with ELK
 
