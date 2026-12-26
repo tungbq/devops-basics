@@ -65,4 +65,4 @@ flowchart LR
 
 ### Recommended Books
 
-- N/A
+- _Pro Git_ by Scott Chacon and Ben Straub (Apress). Free to read: https://git-scm.com/book

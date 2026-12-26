@@ -67,8 +67,28 @@ To start using Dynatrace, just create a free trial account, install OneAgent on 
 
 ### Dynatrace Cheatsheet
 
-- N/A
+Query an environment with the API. The token needs read access for what you ask.
+
+```bash
+export DT_URL=https://<environment-id>.live.dynatrace.com
+export DT_TOKEN=<api-token>
+
+curl -H "Authorization: Api-Token $DT_TOKEN" "$DT_URL/api/v2/problems"
+curl -H "Authorization: Api-Token $DT_TOKEN" "$DT_URL/api/v2/metrics?pageSize=20"
+curl -H "Authorization: Api-Token $DT_TOKEN" -G "$DT_URL/api/v2/entities" --data-urlencode 'entitySelector=type("HOST")'
+```
+
+On a monitored Linux host:
+
+```bash
+cd /opt/dynatrace/oneagent/agent/tools
+sudo ./oneagentctl --version
+sudo ./oneagentctl --get-server
+sudo ./oneagentctl --set-host-group=web --restart-service
+```
+
+- OneAgent command line: https://docs.dynatrace.com/docs/ingest-from/dynatrace-oneagent/oneagent-configuration-via-command-line-interface
 
 ### Recommended Books
 
-- N/A
+No current book stands out for this topic. The official docs are the best next read: https://university.dynatrace.com/

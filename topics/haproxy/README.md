@@ -59,4 +59,5 @@ flowchart LR
 
 ### Recommended Books
 
-- N/A
+- _Load Balancing with HAProxy_ by Nick Ramirez (2016).
+- Current reference: https://docs.haproxy.org/

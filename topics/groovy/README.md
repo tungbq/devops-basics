@@ -7,7 +7,10 @@
 
 ### Groovy workflow
 
-- N/A
+1. Write a `.groovy` script. It needs no class and no `main` method.
+2. Run it with `groovy script.groovy`, or try single lines in `groovysh`.
+3. Use Java classes and libraries directly when you need them.
+4. In Jenkins, move repeated steps into a shared library and call them from the `Jenkinsfile`.
 
 ### How it fits together
 
@@ -26,7 +29,8 @@ flowchart LR
 
 ## 2. Prerequisites
 
-- N/A
+- A Java Development Kit (JDK)
+- Basic programming knowledge. Java helps but is not required
 
 ## 3. Installation
 

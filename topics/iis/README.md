@@ -67,7 +67,26 @@ flowchart LR
 
 ### IIS Cheatsheet
 
-- N/A
+Run these in an elevated PowerShell on the server.
+
+```powershell
+iisreset /status                                         # state of the IIS services
+iisreset /restart                                        # restart all of IIS
+
+$appcmd = "$env:windir\system32\inetsrv\appcmd.exe"
+& $appcmd list site                                      # sites and bindings
+& $appcmd list apppool                                   # application pools
+& $appcmd recycle apppool /apppool.name:DefaultAppPool   # recycle one pool
+
+Import-Module IISAdministration
+Get-IISSite
+Get-IISAppPool
+Stop-IISSite -Name "Default Web Site"
+Start-IISSite -Name "Default Web Site"
+```
+
+- appcmd: https://learn.microsoft.com/en-us/iis/get-started/getting-started-with-iis/getting-started-with-appcmdexe
+- IISAdministration: https://learn.microsoft.com/en-us/powershell/module/iisadministration/
 
 ### Recommended Books
 

@@ -6,7 +6,10 @@
 
 ### Nginx workflow
 
-- N/A
+1. Write `server` and `location` blocks in `nginx.conf` or `conf.d/*.conf`.
+2. Check the configuration with `nginx -t`.
+3. Apply it with `nginx -s reload`. Requests already running finish on the old workers.
+4. Watch the access and error logs.
 
 ### How it fits together
 
@@ -68,8 +71,17 @@ docker rm -f my-nginx   # clean up
 
 ### Nginx cheatsheet
 
-- N/A
+```bash
+nginx -v           # version
+nginx -t           # test the configuration
+nginx -T           # print the whole configuration in use
+nginx -s reload    # apply changes without dropping connections
+
+# With the container from the section above
+docker exec my-nginx nginx -t
+docker logs -f my-nginx
+```
 
 ### Recommended Books
 
-- N/A
+- _NGINX Cookbook_ by Derek DeJonghe (O'Reilly).

@@ -89,4 +89,5 @@ flowchart TB
 
 ### Recommended Books
 
-- N/A
+- _Kubernetes: Up and Running_ by Brendan Burns, Joe Beda, Kelsey Hightower and Lachlan Evenson (O'Reilly).
+- _Kubernetes in Action_ by Marko Lukša (Manning).

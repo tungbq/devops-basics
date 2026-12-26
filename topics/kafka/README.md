@@ -69,4 +69,4 @@ flowchart LR
 
 ### Recommended Books
 
-- N/A
+- _Kafka: The Definitive Guide_ by Gwen Shapira, Todd Palino, Rajini Sivaram and Krit Petty (O'Reilly).

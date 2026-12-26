@@ -73,4 +73,5 @@ Install the [Bookinfo sample application](https://istio.io/latest/docs/examples/
 
 ### Recommended Books
 
-- N/A
+- _Istio in Action_ by Christian E. Posta and Rinor Maloku (Manning).
+- _Istio: Up and Running_ by Lee Calcote and Zack Butcher (O'Reilly).

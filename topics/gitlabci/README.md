@@ -6,7 +6,11 @@ GitLab CI/CD is a software development tool that allows organizations to impleme
 
 ### Gitlab CI workflow
 
-- N/A
+1. Add `.gitlab-ci.yml` at the root of the repository.
+2. Define the stages and the jobs in each one.
+3. A push or merge request creates a pipeline, and runners pick up its jobs.
+4. Jobs in one stage run in parallel. By default the next stage starts when they all pass.
+5. Artifacts pass files to later jobs, and `environment` keeps track of deployments.
 
 ### How it fits together
 
@@ -65,4 +69,4 @@ flowchart LR
 
 ### Recommended Books
 
-- N/A
+- _Automating DevOps with GitLab CI/CD Pipelines_ by Christopher Cowell, Nicholas Lotz and Chris Timberlake (Packt).

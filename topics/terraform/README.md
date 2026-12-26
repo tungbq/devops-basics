@@ -63,8 +63,21 @@ flowchart LR
 
 ### Terraform cheatsheet
 
-- N/A
+```bash
+terraform init                      # download providers and modules
+terraform fmt -check                # fail if files are not formatted
+terraform validate                  # check the configuration
+terraform plan -out=tfplan          # preview and save the changes
+terraform apply tfplan              # apply exactly that plan
+terraform output                    # show outputs
+terraform state list                # list managed resources
+terraform state show <address>      # show one resource
+terraform workspace list            # list workspaces
+terraform destroy                   # delete everything it manages
+```
+
+More commands: https://cmd.tungbq.dev/#terraform-commands
 
 ### Recommended Books
 
-- N/A
+- _Terraform: Up and Running_ by Yevgeniy Brikman (O'Reilly).

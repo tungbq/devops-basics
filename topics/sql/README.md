@@ -50,4 +50,5 @@ flowchart LR
 
 ### Recommended Books
 
-- N/A
+- _Learning SQL_ by Alan Beaulieu (O'Reilly).
+- _High Performance MySQL_ by Silvia Botros and Jeremy Tinley (O'Reilly).
