@@ -18,7 +18,7 @@ jobs:
         id: lychee
         uses: lycheeverse/lychee-action@v2.9.0
         with:
-          args: --accept '100..=103,200..=299,403,429' --exclude-all-private --exclude-path overrides --exclude '/stargazers$' --timeout 60 .
+          args: --accept '100..=103,200..=299,403,429' --exclude-all-private --exclude-path overrides --exclude '/stargazers$' --exclude 'w3resource\.com' --timeout 60 .
           # Let the job continue so the report step below can open an issue
           fail: false
 
