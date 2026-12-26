@@ -1,0 +1,29 @@
+---
+- name: Set up a small demo application
+  hosts: web
+  gather_facts: true
+  vars:
+    app_port: 8080
+  tasks:
+    - name: Create the application folder
+      ansible.builtin.file:
+        path: "{{ app_dir }}"
+        state: directory
+        mode: "0755"
+
+    - name: Write the configuration from a template
+      ansible.builtin.template:
+        src: app.conf.j2
+        dest: "{{ app_dir }}/app.conf"
+        mode: "0644"
+      notify: Restart the application
+
+    - name: Show which system was configured
+      ansible.builtin.debug:
+        msg: "{{ app_name }} is configured on {{ ansible_facts['distribution'] }}"
+
+  handlers:
+    # Runs once, at the end, and only if a task that notifies it changed something
+    - name: Restart the application
+      ansible.builtin.debug:
+        msg: "Configuration changed: a real playbook would restart {{ app_name }} here"

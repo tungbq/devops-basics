@@ -45,14 +45,19 @@ flowchart LR
 
 ### Hands-On Example
 
-- TODO
+- [collections-and-closures.groovy](./basics/collections-and-closures.groovy): closures, lists and maps
+- [json-and-files.groovy](./basics/json-and-files.groovy): read and write JSON
+- Next, use Groovy in a pipeline: [Jenkins advanced lab](../jenkins/advanced/)
 
 ## 6. More...
 
 ### Groovy extra resources
 
-- TODO
+- [Official learning page](https://groovy-lang.org/learn.html)
+- [Learn X in Y minutes: Groovy](https://learnxinyminutes.com/groovy/)
+- [Jenkins shared libraries](https://www.jenkins.io/doc/book/pipeline/shared-libraries/)
 
 ### Recommended Books
 
-- TODO
+- [Groovy in Action, Second Edition](https://www.manning.com/books/groovy-in-action-second-edition)
+- [Programming Groovy 2](https://pragprog.com/titles/vslg2/programming-groovy-2/)
