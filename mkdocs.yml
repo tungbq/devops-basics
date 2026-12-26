@@ -5,7 +5,7 @@ site_author: Tung Leo
 repo_url: https://github.com/tungbq/devops-basics
 repo_name: tungbq/devops-basics
 edit_uri: edit/main/
-copyright: Copyright &copy; 2024 Tung Leo &amp; Contributors
+copyright: Copyright &copy; 2024&ndash;2026 <a href="https://tungbq.dev">Tung Leo</a> &amp; Contributors
 
 # docs_dir must be a subdirectory of the directory containing mkdocs.yml.
 # Repo content (topics/, getting-started/, etc.) is symlinked into docs/
@@ -19,20 +19,20 @@ theme:
   logo: https://upload.wikimedia.org/wikipedia/commons/0/05/Devops-toolchain.svg
   favicon: https://upload.wikimedia.org/wikipedia/commons/0/05/Devops-toolchain.svg
   font:
-    text: Inter
+    text: IBM Plex Sans
     code: JetBrains Mono
   palette:
     - media: "(prefers-color-scheme: light)"
       scheme: default
-      primary: teal
-      accent: cyan
+      primary: custom
+      accent: custom
       toggle:
         icon: material/brightness-7
         name: Switch to dark mode
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
-      primary: teal
-      accent: cyan
+      primary: custom
+      accent: custom
       toggle:
         icon: material/brightness-4
         name: Switch to light mode
@@ -75,6 +75,8 @@ plugins:
         remove_comments: true
 
 markdown_extensions:
+  # turn bare URLs into links, as GitHub does
+  - pymdownx.magiclink
   - admonition
   - tables
   - attr_list
