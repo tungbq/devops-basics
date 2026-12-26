@@ -1,0 +1,23 @@
+{
+  "index_patterns": ["logs-demo-*"],
+  "data_stream": {},
+  "priority": 500,
+  "template": {
+    "settings": {
+      "index.lifecycle.name": "logs-demo",
+      "index.default_pipeline": "logs-demo",
+      "number_of_replicas": 0
+    },
+    "mappings": {
+      "properties": {
+        "@timestamp": { "type": "date" },
+        "message": { "type": "text" },
+        "client_ip": { "type": "ip" },
+        "method": { "type": "keyword" },
+        "path": { "type": "keyword" },
+        "status": { "type": "short" },
+        "duration_ms": { "type": "integer" }
+      }
+    }
+  }
+}
