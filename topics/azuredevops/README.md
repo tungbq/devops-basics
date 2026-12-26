@@ -53,4 +53,9 @@ flowchart LR
 
 ### Recommended Books
 
-- TODO
+- *Azure DevOps Explained* (Zaal, Demiliani, Malik), Packt
+- *Implementing Azure DevOps Solutions* (Been, van der Gaag), Packt
+
+### Certification
+
+- [DevOps Engineer Expert (AZ-400)](https://learn.microsoft.com/en-us/credentials/certifications/devops-engineer/)
