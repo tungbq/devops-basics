@@ -1,61 +1,150 @@
-# Trivy Practice
+# Trivy practice
 
-## Exercises
+Find vulnerabilities, misconfigurations and secrets, then fix them and gate a build.
 
-### Exercise 1: Scan and Fix a Container Image
+**You need:** Docker and internet access. Trivy runs from its official image; findings change as new CVEs are published.
 
-1. Scan `python:3.9` for CRITICAL vulnerabilities
-2. Run: `trivy image --severity CRITICAL python:3.9`
-3. Note the CVEs found
-4. Scan `python:3.12-slim` — compare the results
-5. Understand why using minimal/newer base images reduces your attack surface
+```bash
+mkdir -p /tmp/trivy-practice && cd /tmp/trivy-practice
+trivy() { docker run --rm -i -v "$PWD:/work" -w /work -v trivy-practice-cache:/root/.cache aquasec/trivy:0.70.0 "$@"; }
+```
 
----
+## Exercise 1: Compare two base images (beginner)
 
-### Exercise 2: IaC Misconfiguration Scanning
+Count the serious vulnerabilities in an old image and a current one.
 
-1. Create a Terraform file defining an S3 bucket with public access enabled
-2. Scan it with: `trivy config ./`
-3. Note the misconfigurations flagged (ACL, versioning, encryption)
-4. Fix each finding and re-scan until it passes
+<details markdown="1">
+<summary>Solution</summary>
 
-**Goal**: Practice secure IaC development with fast feedback
+```bash
+trivy image --scanners vuln --severity HIGH,CRITICAL python:3.9 > old.txt
+trivy image --scanners vuln --severity HIGH,CRITICAL python:3.13-alpine > new.txt
+grep 'Total:' old.txt new.txt || true
+```
 
----
+</details>
 
-### Exercise 3: Integrate Trivy in GitHub Actions
+**Check:** both reports exist. Smaller, newer images usually have far fewer findings.
 
-1. Create a `Dockerfile` for a simple Node.js app
-2. Add a GitHub Actions workflow that:
-   - Builds the Docker image
-   - Scans it with Trivy
-   - Fails the build if CRITICAL CVEs are found
-   - Uploads SARIF results to GitHub Security tab
-3. Intentionally use an older base image and observe the pipeline fail
+```bash
+test -s old.txt && test -s new.txt
+```
 
-**Reference**: https://github.com/aquasecurity/trivy-action
+## Exercise 2: Fix a misconfigured Dockerfile (beginner)
 
----
+Scan this Dockerfile and fix what Trivy reports until it passes.
 
-### Exercise 4: Generate and Validate an SBOM
+```bash
+mkdir -p app
+printf 'FROM alpine:latest\nCMD ["sleep", "60"]\n' > app/Dockerfile
+```
 
-1. Pull an image: `docker pull redis:7`
-2. Generate a CycloneDX SBOM: `trivy image --format cyclonedx --output sbom.json redis:7`
-3. Inspect the SBOM to list all components
-4. Use the SBOM to scan for vulnerabilities: `trivy sbom sbom.json`
+<details markdown="1">
+<summary>Solution</summary>
 
-**Goal**: Understand Software Bill of Materials in supply chain security
+Pin the tag, run as a normal user and declare a health check.
 
----
+```bash
+trivy config app || true
+cat > app/Dockerfile <<'DOCKER'
+FROM alpine:3.22
+RUN adduser -D app
+USER app
+HEALTHCHECK CMD ["true"]
+CMD ["sleep", "60"]
+DOCKER
+```
 
-### Exercise 5: Kubernetes Cluster Security Audit
+</details>
 
-1. If you have a running Kubernetes cluster (minikube/kind), run:
-   ```bash
-   trivy k8s --report summary cluster
-   ```
-2. Review findings by category (vulnerabilities, misconfigurations)
-3. Pick one HIGH finding and research how to fix it
-4. Apply the fix and re-run to confirm remediation
+**Check:** `--exit-code 1` fails the command if anything is found.
 
-**Reference**: https://trivy.dev/latest/docs/target/kubernetes/
+```bash
+trivy config --exit-code 1 app
+```
+
+## Exercise 3: Catch a committed secret (intermediate)
+
+Scan a folder that contains a private key, then remove the problem.
+
+<details markdown="1">
+<summary>Solution</summary>
+
+A real leaked key must also be revoked: deleting the file does not remove it from Git history.
+
+```bash
+mkdir -p leak
+docker run --rm alpine:3.22 sh -c 'apk add -q openssl && openssl genrsa 2048 2>/dev/null' > leak/id_rsa
+trivy fs --scanners secret --exit-code 1 leak > secret.txt || true
+grep -i 'private' secret.txt
+rm leak/id_rsa
+```
+
+</details>
+
+**Check:**
+
+```bash
+trivy fs --scanners secret --exit-code 1 leak
+```
+
+## Exercise 4: Produce and scan an SBOM (intermediate)
+
+Create a CycloneDX list of everything in an image, then scan the list instead of the image.
+
+<details markdown="1">
+<summary>Solution</summary>
+
+```bash
+trivy image --format cyclonedx --output sbom.json alpine:3.22
+trivy sbom --severity HIGH,CRITICAL sbom.json
+```
+
+</details>
+
+**Check:**
+
+```bash
+grep '"bomFormat": "CycloneDX"' sbom.json
+```
+
+## Exercise 5: Write a build gate (advanced)
+
+Fail on fixable critical findings, while allowing one reviewed exception with a written reason.
+
+<details markdown="1">
+<summary>Solution</summary>
+
+`.trivyignore` holds accepted findings. Record why, and when to look again. The ID below is only an example.
+
+```bash
+cat > .trivyignore <<'IGNORE'
+# Reason: affected feature is not used. Review by: 2027-03-01
+CVE-2000-0000
+IGNORE
+gate() {
+  trivy image --scanners vuln --severity CRITICAL --ignore-unfixed \
+    --ignorefile .trivyignore --exit-code 1 "$1"
+}
+gate alpine:3.22 || echo "gate failed: new critical findings"
+```
+
+</details>
+
+**Check:** the old image must not pass.
+
+```bash
+! gate python:3.9-bullseye >/dev/null
+```
+
+## Clean up
+
+```bash
+cd /tmp && rm -rf /tmp/trivy-practice
+docker volume rm trivy-practice-cache
+```
+
+## Go further
+
+- [Trivy in GitHub Actions](https://github.com/aquasecurity/trivy-action)
+- [Scan a Kubernetes cluster](https://trivy.dev/latest/docs/target/kubernetes/)
