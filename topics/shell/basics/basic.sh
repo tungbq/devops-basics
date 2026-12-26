@@ -66,27 +66,48 @@ grep t$ data/grep_example.txt # Lines that end with the letter 't'
 grep --help                   # Get help with more grep options
 print_separator
 
-# TODO: Add sed command
+# Sed examples
+# sed reads text line by line and applies an edit to it.
 
-<<comment
- you have a file called data/grep_example.txt  with the following content needs to be replaced and shown:
- 
-           ==>  grep_example.txt
-comment
-sed 's/grep_example.txt/filename/' data/grep_example.txt  
+# s/old/new/ replaces the first match on each line and prints the result.
+# The file itself does not change.
+sed 's/grep_example.txt/filename/' data/grep_example.txt
 
-<<comment
-When you use sed without the -i option, it performs the specified operations (like search and replace) on the input stream (or file) 
-and prints the modified content to the standard output. 
-It does not modify the original file.
-comment
+# g replaces every match on a line, not only the first
+echo "a-b-c" | sed 's/-/+/g'
 
-sed -i 's/grep_example.txt/filename/' data/grep_example.txt  
-<<comment
+# Print only lines 1 to 3
+sed -n '1,3p' data/grep_example.txt
 
-When you use sed -i, it modifies the file in-place. It directly updates the content of the file with the changes specified in the sed command.
+# Delete empty lines
+sed '/^$/d' data/grep_example.txt
 
-In summary, using sed alone won't modify the original file; it will only display the modified content on the terminal. On the other hand, 
-sed -i will apply the changes directly to the file, making the modifications persistent.
-comment
-# TODO: Add regex
+# -i edits the file in place. Try it on a copy, so the original stays as it is.
+sed_copy="$(mktemp)"
+cp data/grep_example.txt "$sed_copy"
+sed -i 's/grep/search/g' "$sed_copy"
+grep -c "search" "$sed_copy"
+rm -f "$sed_copy"
+print_separator
+
+# Regex examples (grep -E understands extended regular expressions)
+log_lines='10.0.0.1 GET /health 200
+10.0.0.2 POST /login 401
+10.0.0.3 GET /orders 503
+admin@example.com signed in'
+
+# [0-9]+ is one or more digits, \. is a real dot
+echo "$log_lines" | grep -E '^([0-9]+\.){3}[0-9]+ '
+
+# 4 or 5 followed by two digits at the end of a line: client and server errors
+echo "$log_lines" | grep -E ' [45][0-9]{2}$'
+
+# -o prints only the part that matches: here, email addresses
+echo "$log_lines" | grep -oE '[[:alnum:]._-]+@[[:alnum:].-]+\.[a-z]+'
+
+# Alternatives with |
+echo "$log_lines" | grep -E 'GET|POST'
+
+# Capture groups with sed -E: \1 is the method, \2 the path
+echo "$log_lines" | sed -nE 's/.* (GET|POST) ([^ ]+) .*/\2 was requested with \1/p'
+print_separator

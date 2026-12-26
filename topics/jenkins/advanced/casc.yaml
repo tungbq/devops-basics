@@ -1,0 +1,25 @@
+# Jenkins Configuration as Code: system settings, security and jobs in one file
+jenkins:
+  systemMessage: "DevOps Basics lab, configured from casc.yaml"
+  # Running builds on the controller is fine for a lab. In production use agents.
+  numExecutors: 3
+  securityRealm:
+    local:
+      allowsSignup: false
+      users:
+        - id: admin
+          password: ${ADMIN_PASSWORD}
+  authorizationStrategy:
+    loggedInUsersCanDoAnything:
+      allowAnonymousRead: false
+
+jobs:
+  - script: >
+      pipelineJob('demo') {
+        definition {
+          cps {
+            script(new File('/var/jenkins_config/Jenkinsfile').text)
+            sandbox(true)
+          }
+        }
+      }

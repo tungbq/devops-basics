@@ -1,0 +1,11 @@
+services:
+  jenkins:
+    build: .
+    ports:
+      # Only reachable from your own machine: the lab password is public
+      - "127.0.0.1:8085:8080"
+    environment:
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-admin}
+    volumes:
+      - ./casc.yaml:/var/jenkins_config/casc.yaml:ro
+      - ./Jenkinsfile:/var/jenkins_config/Jenkinsfile:ro

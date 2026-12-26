@@ -1,0 +1,68 @@
+pipeline {
+    agent any
+
+    parameters {
+        choice(name: 'ENVIRONMENT', choices: ['dev', 'staging', 'prod'], description: 'Where to deploy')
+        booleanParam(name: 'RUN_SLOW_TESTS', defaultValue: false, description: 'Also run the slow tests')
+    }
+
+    options {
+        timeout(time: 10, unit: 'MINUTES')
+        disableConcurrentBuilds()
+        buildDiscarder(logRotator(numToKeepStr: '10'))
+    }
+
+    environment {
+        APP_NAME = 'demo-app'
+    }
+
+    stages {
+        stage('Build') {
+            steps {
+                sh 'mkdir -p out && echo "$APP_NAME number $BUILD_NUMBER" > out/app.txt'
+                stash name: 'app', includes: 'out/**'
+            }
+        }
+
+        stage('Test') {
+            failFast true
+            parallel {
+                stage('Unit') {
+                    steps { sh 'echo unit tests passed' }
+                }
+                stage('Lint') {
+                    steps { sh 'echo lint passed' }
+                }
+                stage('Slow') {
+                    when { expression { params.RUN_SLOW_TESTS } }
+                    steps { sh 'sleep 5; echo slow tests passed' }
+                }
+            }
+        }
+
+        stage('Approve') {
+            when { expression { params.ENVIRONMENT == 'prod' } }
+            options { timeout(time: 5, unit: 'MINUTES') }
+            steps {
+                input message: "Deploy ${env.APP_NAME} to prod?"
+            }
+        }
+
+        stage('Deploy') {
+            steps {
+                unstash 'app'
+                sh 'cat out/app.txt'
+                echo "Deploying to ${params.ENVIRONMENT}"
+            }
+        }
+    }
+
+    post {
+        success {
+            archiveArtifacts artifacts: 'out/**', fingerprint: true
+        }
+        always {
+            echo "Result: ${currentBuild.currentResult}"
+        }
+    }
+}
