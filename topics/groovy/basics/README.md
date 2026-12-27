@@ -1,8 +1,12 @@
-# Install groovy
+# Groovy basics
+
+Install Groovy and run small scripts that show the parts Jenkins pipelines use.
+
+## Install Groovy
 
 - See: [groovy guide](../../groovy/README.md)
 
-# Run the examples
+## Run the examples
 
 | Script | What it shows |
 |---|---|

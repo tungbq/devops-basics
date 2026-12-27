@@ -1,4 +1,6 @@
-## Basics of GitHub Actrion
+# GitHub Actions basics
+
+Write a first workflow that runs on every push, and see where to read its result.
 
 ## Github Action - Helloworld
 

@@ -32,19 +32,15 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements-docs.txt
 
-      - name: Symlink repo content into docs/
-        # MkDocs requires docs_dir to be a child of the config file directory.
-        # We use docs/ as docs_dir, so we symlink the repo-root content trees
-        # into docs/ so MkDocs can find them without moving any files.
-        run: |
-          cd docs
-          for d in topics getting-started projects troubleshooting assets; do
-            ln -sfn ../$d $d
-            echo "Linked: $d"
-          done
-          ln -sf ../CONTRIBUTING.md CONTRIBUTING.md
-          [ -f ../ROADMAP.md ] && ln -sf ../ROADMAP.md ROADMAP.md \
-            || echo "ROADMAP.md not found, skipping"
+      - name: Cache share images
+        uses: actions/cache@v6
+        with:
+          key: share-images-${{ github.run_id }}
+          path: .cache/plugin/social
+          restore-keys: share-images-
+
+      - name: Link repo content into docs/
+        run: ./tools/link-docs.sh
 
       - name: Build and deploy docs to GitHub Pages
         run: mkdocs gh-deploy --force --clean

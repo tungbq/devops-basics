@@ -1,6 +1,6 @@
 # OpenTofu practice
 
-Variables, loops, safe changes, modules and tests, all with local resources. No cloud account needed.
+OpenTofu variables, loops, safe changes, modules and tests, all with local resources. No cloud account needed.
 
 **You need:** Docker. OpenTofu runs from its official image.
 

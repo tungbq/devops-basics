@@ -1,4 +1,6 @@
-# Ansible advanced
+# Ansible beyond the basics
+
+Playbooks that read files and host details, a project built from roles, and Ansible in a container.
 
 | Example | What it shows |
 |---|---|

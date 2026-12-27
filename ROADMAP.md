@@ -8,6 +8,7 @@ This document outlines the planned improvements and upcoming content for DevOps 
 
 | Topic | Description |
 |-------|-------------|
+| Backstage | Developer portal framework by Spotify |
 | FluxCD | CNCF-graduated GitOps engine, complement to ArgoCD |
 | Grafana | Metrics visualization and dashboards |
 | Vault | HashiCorp Vault secrets management |
@@ -22,7 +23,6 @@ These are planned or in-progress based on community demand and industry relevanc
 | Topic | Category | Priority | Notes |
 |-------|----------|----------|-------|
 | **Crossplane** | IaC / Platform Eng | High | Kubernetes-native infrastructure management |
-| **Backstage** | Platform Engineering | High | Developer portal framework by Spotify |
 | **Dagger** | CI/CD | Medium | Portable CI/CD pipelines as code |
 | **Pulumi** | IaC | Medium | IaC with real programming languages |
 | **Cilium / eBPF** | Networking | Medium | eBPF-based networking and security for K8s |
@@ -37,32 +37,30 @@ These are planned or in-progress based on community demand and industry relevanc
 
 ### Content Quality
 
-- [ ] Add more runnable `advanced/` examples to topics that only have `basics/`
-- [ ] Add video links for key topics (YouTube, official training)
-- [ ] Add comparison guides: Docker vs Podman, Terraform vs OpenTofu, ArgoCD vs FluxCD
-- [ ] Expand practice exercises for existing topics (aim for 5+ exercises each)
+- [x] At least 5 exercises with solutions for most topics
+- [x] Exercises run automatically every week, so they keep working
+- [ ] Break-and-fix labs: something is broken, find out why and repair it
+- [ ] Comparison guides: Docker and Podman, Terraform and OpenTofu, Argo CD and Flux
+- [ ] More runnable `advanced/` examples for topics that only have `basics/`
 
-### Website (tungbq.github.io/devops-basics)
+### Website ([devops.tungbq.dev](https://devops.tungbq.dev/))
 
-- [x] MkDocs Material theme setup
-- [ ] Add search functionality
-- [ ] Add dark/light mode toggle
-- [ ] Improve mobile responsiveness
-- [ ] Add topic difficulty tags (Beginner / Intermediate / Advanced)
+- [x] Search, dark mode and a layout that works on phones
+- [x] A title, description and share image of its own for every page
+- [ ] Topic difficulty (Beginner / Intermediate / Advanced)
 
 ### Community & Discoverability
 
 - [x] GitHub issue templates (bug report, topic request, content improvement)
 - [ ] GitHub Discussions for Q&A
 - [ ] Learning paths for different roles (SRE, Platform Engineer, Developer)
-- [ ] Monthly "New Topics" highlight in README
 - [ ] Add repo to awesome-devops lists
 
 ### Automation
 
-- [ ] Automated broken link checker (weekly)
-- [ ] Script linting for all `.sh` files in CI
-- [x] Auto-generate topics table in README from directory structure — `tools/generate-main-readme.sh` (run it directly, or `--check` for CI)
+- [x] Broken link checker, twice a month
+- [x] Script linting for all `.sh` files in CI
+- [x] Check that every topic has a row in the README table
 
 ## Learning Paths (Planned) 🗺️
 
@@ -75,4 +73,4 @@ We plan to add structured learning paths for different DevOps roles:
 
 ---
 
-*Last updated: 2025 — This roadmap is a living document and will be updated as we grow.*
+*Last updated: December 2026 — This roadmap is a living document and will be updated as we grow.*

@@ -1,5 +1,7 @@
 # Build an Ubuntu machine image on AWS with Packer
 
+Use a Packer template to create your own Amazon Machine Image (AMI).
+
 ## Prerequisites
 
 - AWS account
