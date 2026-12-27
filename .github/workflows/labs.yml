@@ -1,0 +1,37 @@
+name: Break-and-fix Labs
+
+# Every lab must be broken after `start` and repaired after `solve`.
+on:
+  pull_request:
+    paths:
+      - 'labs/**'
+      - '.github/workflows/labs.yml'
+  workflow_dispatch:
+  schedule:
+    - cron: '0 4 * * 1' # Mondays
+
+permissions:
+  contents: read
+
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    outputs:
+      labs: ${{ steps.list.outputs.labs }}
+    steps:
+      - uses: actions/checkout@v7
+      - id: list
+        run: echo "labs=$(./labs/lab.sh list | awk '{print $1}' | jq -Rnc '[inputs]')" >> "$GITHUB_OUTPUT"
+
+  test:
+    needs: list
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        lab: ${{ fromJSON(needs.list.outputs.labs) }}
+    name: ${{ matrix.lab }}
+    steps:
+      - uses: actions/checkout@v7
+      - run: ./labs/lab.sh test "${{ matrix.lab }}"

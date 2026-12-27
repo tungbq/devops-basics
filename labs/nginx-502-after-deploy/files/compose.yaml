@@ -1,0 +1,20 @@
+services:
+  web:
+    image: nginx:1.29-alpine
+    ports:
+      - "127.0.0.1:18104:80"
+    volumes:
+      - ./nginx.conf:/etc/nginx/conf.d/default.conf:ro
+    networks: [shop]
+    depends_on: [app]
+  app:
+    image: python:3.13-alpine
+    command: sh -c "echo release $RELEASE > /srv/index.html && exec python -m http.server 3000 --directory /srv"
+    networks:
+      shop:
+        ipv4_address: $APP_IP
+networks:
+  shop:
+    ipam:
+      config:
+        - subnet: 10.203.104.0/24

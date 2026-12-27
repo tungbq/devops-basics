@@ -1,0 +1,10 @@
+services:
+  import:
+    image: python:3.13-alpine
+    command: sh -c "python -u /app/make_orders.py && exec python -u /app/import_orders.py"
+    # The server is full. This job cannot get more memory.
+    mem_limit: 64m
+    memswap_limit: 64m
+    volumes:
+      - ./make_orders.py:/app/make_orders.py:ro
+      - ./import_orders.py:/app/import_orders.py:ro

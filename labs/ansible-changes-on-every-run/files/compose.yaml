@@ -1,0 +1,13 @@
+services:
+  server:
+    build: .
+    init: true
+    command: sleep infinity
+    working_dir: /work
+    environment:
+      # Hide messages that have nothing to do with this lab
+      ANSIBLE_LOCALHOST_WARNING: "false"
+      ANSIBLE_INVENTORY_UNPARSED_WARNING: "false"
+      PYTHONWARNINGS: ignore
+    volumes:
+      - ./playbook.yml:/work/playbook.yml:ro

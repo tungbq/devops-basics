@@ -1,0 +1,35 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: shop
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: shop
+  template:
+    metadata:
+      labels:
+        app: shop
+    spec:
+      terminationGracePeriodSeconds: 1
+      containers:
+        - name: shop
+          image: busybox:1.37
+          # Loads its product list first, which takes 25 seconds.
+          command:
+            - sh
+            - -c
+            - |
+              echo "Loading products"
+              sleep 25
+              mkdir -p /www && echo The shop is open > /www/index.html
+              echo "Shop is ready on port 8080"
+              exec httpd -f -p 8080 -h /www
+          livenessProbe:
+            httpGet:
+              path: /
+              port: 8080
+            initialDelaySeconds: 5
+            periodSeconds: 3
+            failureThreshold: 3
