@@ -1,0 +1,11 @@
+<?xml version="1.1" encoding="UTF-8"?>
+<project>
+  <description>Deploys the shop</description>
+  <assignedNode>docker-agent</assignedNode>
+  <canRoam>false</canRoam>
+  <builders>
+    <hudson.tasks.Shell>
+      <command>echo "Deploying the shop"</command>
+    </hudson.tasks.Shell>
+  </builders>
+</project>

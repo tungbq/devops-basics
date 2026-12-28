@@ -197,3 +197,7 @@ cd /tmp && rm -rf /tmp/terraform-practice
 - [Get started on Azure](https://developer.hashicorp.com/terraform/tutorials/azure-get-started)
 - [App Service with Terraform](https://learn.microsoft.com/en-us/azure/app-service/provision-resource-terraform?tabs=linux)
 - [Deploy AKS with Terraform](https://learn.microsoft.com/en-us/azure/aks/learn/quick-kubernetes-deploy-terraform?pivots=development-environment-azure-cli)
+
+## Next: repair something broken
+
+Try the break-and-fix labs: [a rename that destroys a database](../../../labs/terraform-rename-destroys-resource/README.md).

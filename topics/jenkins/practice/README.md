@@ -199,3 +199,7 @@ cd /tmp && rm -rf /tmp/jenkins-practice
 - Pipelines in this repo: [basics/](../basics/)
 - [Pipeline examples](https://www.jenkins.io/doc/pipeline/examples/) and [more on GitHub](https://github.com/jenkinsci/pipeline-examples)
 - [Deploy to Azure App Service from Jenkins](https://learn.microsoft.com/en-us/azure/developer/jenkins/deploy-to-azure-app-service-using-azure-cli), with a [sample app](https://github.com/azure-devops/javawebappsample)
+
+## Next: repair something broken
+
+Try the break-and-fix labs: [a build that never starts](../../../labs/jenkins-build-stuck-in-queue/README.md).

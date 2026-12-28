@@ -187,3 +187,7 @@ cd /tmp && rm -rf /tmp/ansible-practice
 
 - Projects in this repo: [advanced/](https://github.com/tungbq/devops-basics/tree/main/topics/ansible/advanced)
 - [Ansible getting started](https://docs.ansible.com/ansible/latest/getting_started/index.html)
+
+## Next: repair something broken
+
+Try the break-and-fix labs: [a playbook that changes something on every run](../../../labs/ansible-changes-on-every-run/README.md).

@@ -175,3 +175,7 @@ cd /tmp && rm -rf /tmp/nginx-practice
 
 - [HTTP load balancing](https://nginx.org/en/docs/http/load_balancing.html)
 - [Reverse proxy](https://docs.nginx.com/nginx/admin-guide/web-server/reverse-proxy/)
+
+## Next: repair something broken
+
+Try the break-and-fix labs: [502 after every deployment](../../../labs/nginx-502-after-deploy/README.md) and [a certificate nobody trusts](../../../labs/tls-missing-intermediate/README.md).

@@ -172,3 +172,7 @@ kubectl delete namespace practice
 - [WordPress and MySQL with persistent volumes](https://kubernetes.io/docs/tutorials/stateful-application/mysql-wordpress-persistent-volume/)
 - [Microservices demo](https://github.com/GoogleCloudPlatform/microservices-demo)
 - [K8sHub](https://github.com/tungbq/K8sHub)
+
+## Next: repair something broken
+
+Try the break-and-fix labs: [a Service that does not answer](../../../labs/kubernetes-service-no-endpoints/README.md) and [a Pod that keeps restarting](../../../labs/kubernetes-liveness-probe-restarts/README.md).

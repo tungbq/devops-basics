@@ -157,3 +157,7 @@ cd /tmp && rm -rf /tmp/shell-practice
 
 - More exercises with answers: [advanced/excercise](../advanced/excercise/)
 - [Shell scripting tutorial](https://github.com/techarkit/shell-scripting-tutorial?tab=readme-ov-file)
+
+## Next: repair something broken
+
+Try the break-and-fix labs: [a full disk without large files](../../../labs/linux-disk-full-deleted-file/README.md).

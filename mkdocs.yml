@@ -198,6 +198,23 @@ nav:
       - VirtualBox: topics/virtualbox/README.md
       - Backstage: topics/backstage/README.md
       - SSH: topics/ssh/README.md
+  - Labs:
+    - Overview: labs/README.md
+    - Docker:
+      - Connection reset by peer: labs/docker-connection-reset/README.md
+      - Exit code 137: labs/docker-exit-code-137/README.md
+    - Kubernetes:
+      - Service without endpoints: labs/kubernetes-service-no-endpoints/README.md
+      - Liveness probe failed: labs/kubernetes-liveness-probe-restarts/README.md
+    - Web & TLS:
+      - Nginx 502 after deployment: labs/nginx-502-after-deploy/README.md
+      - Missing issuer certificate: labs/tls-missing-intermediate/README.md
+    - Automation:
+      - Terraform rename destroys: labs/terraform-rename-destroys-resource/README.md
+      - Ansible changes every run: labs/ansible-changes-on-every-run/README.md
+      - Jenkins build stuck: labs/jenkins-build-stuck-in-queue/README.md
+    - Linux:
+      - Disk full, no large files: labs/linux-disk-full-deleted-file/README.md
   - Projects:
     - Overview: projects/README.md
     - CI/CD Observability: projects/ci-cd-observability/README.md

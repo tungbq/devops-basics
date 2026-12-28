@@ -153,3 +153,7 @@ rm -rf /tmp/docker-practice
 
 - [Docker workshop](https://docs.docker.com/get-started/workshop/)
 - [Containerize a .NET app](https://learn.microsoft.com/en-us/dotnet/core/docker/build-container?tabs=linux&pivots=dotnet-9-0)
+
+## Next: repair something broken
+
+Try the break-and-fix labs: [connection reset by peer](../../../labs/docker-connection-reset/README.md) and [exit code 137](../../../labs/docker-exit-code-137/README.md).

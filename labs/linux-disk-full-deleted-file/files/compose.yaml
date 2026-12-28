@@ -1,0 +1,10 @@
+services:
+  server:
+    image: alpine:3.22
+    init: true
+    command: sh /app/supervisor.sh
+    volumes:
+      - ./supervisor.sh:/app/supervisor.sh:ro
+      - ./orders.sh:/app/orders.sh:ro
+    tmpfs:
+      - /var/log/shop:size=48m

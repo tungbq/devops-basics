@@ -20,6 +20,7 @@ You are new to DevOps or want to learn some DevOps tools, or you are already a D
 - **Wide range of topics**: Explore **40+** important DevOps subjects like Docker, Kubernetes, Terraform, Ansible, Cloud services, System Architecture, Monitoring, Security, and more.
 - **Useful resources**: Each topic comes with an overview, official documentation links, cheatsheets, and extra resources to help you learn more.
 - **Hands-On practice**: Get basic examples for each topic so you can try out what you learn.
+- **Break-and-fix labs**: Repair systems that fail in the way real ones do, and let a check tell you whether you did. See the [labs](./labs/).
 - **Advanced examples**: Once you've grasped the basic concepts, exploring advanced examples will further elevate your skills.
 - **Security-first**: DevSecOps topics including Vault, Trivy, Snyk, and SonarQube for secure-by-default pipelines.
 
@@ -81,6 +82,27 @@ flowchart TB
   RUN -- runs on --> BASE
   BASE -- signals --> SEE
 ```
+
+## Break-and-fix labs 🔧
+
+Something is broken. Find out why, repair it, and let a check tell you whether you did. Everything runs on your own computer, with no cloud account.
+
+```bash
+./labs/lab.sh start docker-connection-reset
+```
+
+| You see | Lab |
+|---|---|
+| `Connection reset by peer`, but the port is published | [Docker](./labs/docker-connection-reset/) |
+| `Exited (137)` and no error in the log | [Docker](./labs/docker-exit-code-137/) |
+| `No space left on device`, but no large files | [Linux](./labs/linux-disk-full-deleted-file/) |
+| `502 Bad Gateway` after every deployment | [Nginx](./labs/nginx-502-after-deploy/) |
+| `unable to get local issuer certificate` | [TLS](./labs/tls-missing-intermediate/) |
+| `Connection refused` from a Service with running Pods | [Kubernetes](./labs/kubernetes-service-no-endpoints/) |
+| `Liveness probe failed`, over and over | [Kubernetes](./labs/kubernetes-liveness-probe-restarts/) |
+| `1 to destroy`, after only changing a name | [Terraform](./labs/terraform-rename-destroys-resource/) |
+| `changed=4` on every run | [Ansible](./labs/ansible-changes-on-every-run/) |
+| `doesn’t have label`, and the build never starts | [Jenkins](./labs/jenkins-build-stuck-in-queue/) |
 
 ## DevOps topics 🔥
 

@@ -1,0 +1,8 @@
+services:
+  web:
+    image: nginx:1.29-alpine
+    ports:
+      - "127.0.0.1:18105:443"
+    volumes:
+      - ./nginx.conf:/etc/nginx/conf.d/default.conf:ro
+      - ./certs:/certs:ro
