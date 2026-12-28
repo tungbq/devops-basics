@@ -43,8 +43,8 @@ fi
 
 # Deploy
 echo "Deploying..."
-docker-compose up setup
-docker-compose up -d
+docker compose up setup
+docker compose up -d
 
 # Verify
 echo "Verifying..."

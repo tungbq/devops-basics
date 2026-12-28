@@ -18,7 +18,7 @@
 
 ```bash
 cd devops-basics/topics/haproxy/basics/
-docker-compose up --build -d
+docker compose up --build -d
 
 # To stop and remove contaienr, run:
 docker compose down
@@ -28,7 +28,7 @@ docker compose down
 
 ```bash
 cd devops-basics/topics/haproxy/basics/
-docker-compose up --build
+docker compose up --build
 
 # To stop, press 'Ctrl + C'
 ```

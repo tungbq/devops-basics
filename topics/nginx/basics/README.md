@@ -12,8 +12,8 @@
 - Run the hands on:
 
   ```bash
-  cd devops-basics/topics/nginx/basic
-  docker-compose up -d
+  cd devops-basics/topics/nginx/basics
+  docker compose up -d
   ```
 
 - Now you'll have an NGINX server acting as a reverse proxy to another web server running in a separate Docker container.
@@ -26,6 +26,6 @@
 - To cleanup resouce, run:
 
   ```bash
-  cd devops-basics/topics/nginx/basic
-  docker-compose down
+  cd devops-basics/topics/nginx/basics
+  docker compose down
   ```
