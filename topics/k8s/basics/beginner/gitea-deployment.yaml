@@ -15,4 +15,4 @@ spec:
     spec:
       containers:
       - name: gitea-container
-        image: gitea/gitea:1.4
+        image: gitea/gitea:1.27

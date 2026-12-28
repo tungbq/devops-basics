@@ -10,7 +10,8 @@ install_argocd_cli() {
 }
 # Deploy argocd
 kubectl create namespace argocd
-kubectl apply -n argocd -f https://raw.githubusercontent.com/argoproj/argo-cd/stable/manifests/install.yaml
+# --server-side: the ApplicationSet CRD is too large for a client-side apply
+kubectl apply -n argocd --server-side --force-conflicts -f https://raw.githubusercontent.com/argoproj/argo-cd/stable/manifests/install.yaml
 
 # Check pods
 kubectl get pods -n argocd
@@ -24,5 +25,6 @@ install_argocd_cli
 # Change the argocd-server service type to LoadBalancer
 kubectl patch svc argocd-server -n argocd -p '{"spec": {"type": "LoadBalancer"}}'
 
-# Port forwarding
+# Port forwarding, once the server is running
+kubectl rollout status deployment/argocd-server -n argocd --timeout=300s
 kubectl port-forward svc/argocd-server -n argocd 8080:443

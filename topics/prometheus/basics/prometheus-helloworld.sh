@@ -29,10 +29,8 @@ console_log "List all the current repo"
 helm repo list
 
 console_log "Deploy Prometheus stable - default chart"
-helm install $PROMETHEUS_NAME prometheus-community/prometheus
-
-console_log "Waiting 20s for Helm deployment completed"
-sleep 20
+# --wait: return when the pods are ready, so that the port forward below works
+helm install $PROMETHEUS_NAME prometheus-community/prometheus --wait --timeout 5m
 
 console_log "Check the installation"
 helm list
@@ -51,7 +49,7 @@ console_log "Congrats! You've just deployed your own Prometheus using Helm ðŸŽ‰ð
 console_log "Your own Prometheus server URL is: http://localhost:$local_port"
 
 console_log "Now visit your own Prometheus server URL"
-console_log "[Search] Under the Search Expression, inpout 'container_cpu_load_average_10s'"
+console_log "[Search] Under the Search Expression, input 'container_cpu_usage_seconds_total'"
 console_log "[Execute] Then hit the 'Execute' button on the right hand side"
 console_log "[Result] You would see the result like:"
 sample_result_output=$'container_cpu_usage_seconds_total{beta_kubernetes_io_arch="amd64", \n  beta_kubernetes_io_os="linux", cpu="total", id="/", instance="docker-desktop", \n  job="kubernetes-nodes-cadvisor", kubernetes_io_arch="amd64",\n  kubernetes_io_hostname="docker-desktop", kubernetes_io_os="linux"}\n  2334.7130145'
