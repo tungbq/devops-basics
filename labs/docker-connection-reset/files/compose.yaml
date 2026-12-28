@@ -1,0 +1,11 @@
+services:
+  shop:
+    image: python:3.13-alpine
+    command: python -u /app/shop.py
+    environment:
+      LISTEN_ADDRESS: 127.0.0.1
+      LISTEN_PORT: "8000"
+    ports:
+      - "127.0.0.1:18101:8000"
+    volumes:
+      - ./shop.py:/app/shop.py:ro

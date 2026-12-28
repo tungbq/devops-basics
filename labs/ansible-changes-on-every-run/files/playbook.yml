@@ -1,0 +1,20 @@
+- name: Configure the shop
+  hosts: localhost
+  connection: local
+  gather_facts: false
+
+  tasks:
+    - name: Create the data folder
+      ansible.builtin.command: mkdir -p /srv/shop
+
+    - name: Set the connection limit
+      ansible.builtin.shell: echo "max_connections=200" >> /etc/shop.conf
+      notify: Restart the shop
+
+    - name: Set the time zone
+      ansible.builtin.shell: echo "timezone=UTC" >> /etc/shop.conf
+      notify: Restart the shop
+
+  handlers:
+    - name: Restart the shop
+      ansible.builtin.shell: echo "$(date) restarted" >> /var/log/shop-restarts.log

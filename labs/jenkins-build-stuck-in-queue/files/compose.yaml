@@ -1,0 +1,11 @@
+services:
+  jenkins:
+    image: jenkins/jenkins:lts-jdk21
+    environment:
+      # No login, so only this computer may connect.
+      JAVA_OPTS: -Djenkins.install.runSetupWizard=false
+    ports:
+      - "127.0.0.1:18110:8080"
+    volumes:
+      - ./setup.groovy:/usr/share/jenkins/ref/init.groovy.d/setup.groovy:ro
+      - ./job.xml:/usr/share/jenkins/ref/jobs/deploy-shop/config.xml:ro
