@@ -24,7 +24,7 @@ flowchart TB
 
 ### Official website documentation of Openstack
 
-- Access the complete [Official Openstack documentation](https://docs.openstack.org/2023.2/) for detailed information and references.
+- Access the complete [Official Openstack documentation](https://docs.openstack.org/) for detailed information and references.
 
 ## 2. Prerequisites
 
@@ -34,7 +34,7 @@ flowchart TB
 
 ### How to install Openstack?
 
-- Follow the steps outlined in the [Openstack installation documentation](https://docs.openstack.org/2023.2/install/) for both local development and production environments.
+- Follow the steps outlined in the [Openstack installation documentation](https://docs.openstack.org/install/) for both local development and production environments.
 - Or use the installation script in [basics](./basics/)
 
 ## 4. Basics of Openstack

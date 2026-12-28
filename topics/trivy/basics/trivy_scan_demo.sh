@@ -52,7 +52,7 @@ spec:
 EOF
 
 echo "Scanning IaC files for misconfigurations..."
-trivy config --no-progress "${TEMPDIR}/"
+trivy config "${TEMPDIR}/"
 
 echo ""
 echo "==================================="

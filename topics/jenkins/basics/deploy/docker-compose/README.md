@@ -1,3 +1,3 @@
 # Run Jenkins with Docker Compose
 
-- Run `docker-compose up -d`
+- Run `docker compose up -d`

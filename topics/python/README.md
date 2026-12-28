@@ -51,8 +51,8 @@ flowchart LR
 
 ### Python Hello World
 
-- Explore the [helloworld.py](./basics/helloworld.py) file in the helloworld directory to get a basic introduction to running a Python script.
-- Run `cd helloworld; python3 helloworld.py`
+- Explore the [helloworld.py](./basics/helloworld.py) file in the basics directory to get a basic introduction to running a Python script.
+- Run `cd basics; python3 helloworld.py`
 
 ## 5. Beyond the Basics
 

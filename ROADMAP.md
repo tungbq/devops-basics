@@ -9,6 +9,7 @@ This document outlines the planned improvements and upcoming content for DevOps 
 | Topic | Description |
 |-------|-------------|
 | Backstage | Developer portal framework by Spotify |
+| SSH | Keys, tunnels, jump hosts and hardening |
 | FluxCD | CNCF-graduated GitOps engine, complement to ArgoCD |
 | Grafana | Metrics visualization and dashboards |
 | Vault | HashiCorp Vault secrets management |
@@ -39,7 +40,7 @@ These are planned or in-progress based on community demand and industry relevanc
 
 - [x] At least 5 exercises with solutions for most topics
 - [x] Exercises run automatically every week, so they keep working
-- [ ] Break-and-fix labs: something is broken, find out why and repair it
+- [x] [Break-and-fix labs](./labs/README.md): something is broken, find out why and repair it
 - [ ] Comparison guides: Docker and Podman, Terraform and OpenTofu, Argo CD and Flux
 - [ ] More runnable `advanced/` examples for topics that only have `basics/`
 

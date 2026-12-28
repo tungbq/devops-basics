@@ -3,7 +3,7 @@ version: '3.8'
 services:
   # Simple web server in python
   web:
-    image: python:3.9-slim
+    image: python:3.13-slim
     container_name: web-server
     command: python -m http.server 8000
     volumes:

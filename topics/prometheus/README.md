@@ -48,8 +48,8 @@ flowchart LR
 ### Prometheus Hello World
 
 - Required knowledge in [helm](../../topics/helm/) | [k8s](../../topics/k8s/) first for better understanding. Because we will deploy our own Prometheus to K8s using Helm
-- Run the demo scipt: `cd basic; ./prometheus-helloworld.sh`
-- (Optional) Run the demo scipt and cleanup right after the demo: `cd basic; ./prometheus-helloworld.sh true`
+- Run the demo scipt: `cd basics; ./prometheus-helloworld.sh`
+- (Optional) Run the demo scipt and cleanup right after the demo: `cd basics; ./prometheus-helloworld.sh true`
 
 ## 5. Beyond the Basics
 

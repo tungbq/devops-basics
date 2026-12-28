@@ -2,7 +2,7 @@
 set -e
 
 echo "Starting Grafana and Prometheus..."
-docker-compose up -d
+docker compose up -d
 
 echo "Waiting for services to be ready..."
 sleep 10

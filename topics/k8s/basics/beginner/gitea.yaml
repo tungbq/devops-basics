@@ -6,4 +6,4 @@ metadata:
 spec:
   containers:
   - name: gitea-container-tung
-    image: gitea/gitea:1.4
+    image: gitea/gitea:1.27
