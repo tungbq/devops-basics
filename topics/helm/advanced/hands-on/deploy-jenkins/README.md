@@ -1,4 +1,4 @@
-# To deploy Jenkins using Helm v3
+# Deploy Jenkins with Helm
 # Docs
 - https://www.jenkins.io/doc/book/installing/kubernetes/#install-jenkins-with-helm-v3
 # Step

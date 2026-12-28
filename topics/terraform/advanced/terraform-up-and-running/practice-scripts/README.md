@@ -1,3 +1,5 @@
-# Step 1: Init TF backend ./tf-backend
+# Terraform: Up and Running, practice scripts
 
-# Step 2: Alb/single
+## Step 1: Init TF backend ./tf-backend
+
+## Step 2: Alb/single

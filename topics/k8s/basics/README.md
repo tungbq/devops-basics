@@ -1,5 +1,7 @@
 # Kubernetes basics
 
+Deploy nginx to a cluster with a deployment and a service, using plain manifests and kubectl.
+
 | Example | What it shows |
 |---|---|
 | [helloworld](./helloworld/) | A deployment and a service for nginx, with a script that applies both |

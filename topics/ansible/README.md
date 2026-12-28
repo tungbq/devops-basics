@@ -2,6 +2,7 @@
 
 ### Overview
 
+- Ansible configures servers and deploys applications from YAML files called playbooks. It works over SSH, so the servers need no agent.
 - See: https://opensource.com/resources/what-ansible
 
 ### Ansible Diagram

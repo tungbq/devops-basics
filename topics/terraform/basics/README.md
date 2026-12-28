@@ -1,4 +1,6 @@
-# Basics of Terraform
+# Terraform basics
+
+Write a small configuration, then see what init, plan, apply and destroy each do.
 
 ## Demo
 

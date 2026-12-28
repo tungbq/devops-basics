@@ -1,0 +1,39 @@
+name: Check Documentation Site
+
+# Pages are published from main, so problems must show up on the pull request.
+on:
+  pull_request:
+    paths:
+      - '**.md'
+      - 'docs/**'
+      - 'overrides/**'
+      - 'mkdocs.yml'
+      - 'requirements-docs.txt'
+      - 'tools/*docs*'
+      - 'tools/*page*'
+      - '.github/workflows/check-docs.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.x'
+          cache: pip
+          cache-dependency-path: requirements-docs.txt
+
+      - run: pip install -r requirements-docs.txt
+
+      - run: ./tools/link-docs.sh
+
+      - run: mkdocs build --quiet
+
+      - name: Every page needs its own title, description and share image
+        run: python3 tools/check-page-metadata.py site

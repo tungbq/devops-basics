@@ -63,9 +63,17 @@ theme:
       scripting: fontawesome/brands/linux
       networking: octicons/globe-16
 
+hooks:
+  - tools/page_metadata.py
+
 plugins:
   - search:
       lang: en
+  - social:  # share image and tags for every page
+      cards_layout_options:
+        background_color: "#0f172a"
+        color: "#f8fafc"
+        logo: docs/images/share-mark.svg
   - tags  # tags_file removed — deprecated in recent Material versions
   - minify:
       minify_html: true

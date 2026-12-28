@@ -1,5 +1,7 @@
 # Docker basics
 
+Pull an image, run a container from it, and learn the commands you will use every day.
+
 | File | What it is |
 |---|---|
 | [docker-helloworld.sh](./docker-helloworld.sh) | Pulls an image, lists it and runs a container |

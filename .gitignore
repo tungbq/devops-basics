@@ -1,2 +1,14 @@
 nohup.out
 workspace
+
+# Local docs site
+/site/
+/.cache/
+__pycache__/
+/docs/topics
+/docs/getting-started
+/docs/projects
+/docs/troubleshooting
+/docs/assets
+/docs/CONTRIBUTING.md
+/docs/ROADMAP.md

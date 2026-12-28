@@ -1,4 +1,7 @@
-# Sample project looks like:
+# Ansible project structure
+
+How a project with roles is laid out, and a small one you can run.
+
 ```
 my_ansible_project/
 ├── roles/

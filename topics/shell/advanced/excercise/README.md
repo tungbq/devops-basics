@@ -1,4 +1,4 @@
-# Excercise
+# Shell script exercises
 
 ## Practical collection to improve your shell script skill
 

@@ -1,4 +1,4 @@
-# Cannot run Jenkins
+# Jenkins pod: plugin prerequisites not met
 - Issue Multiple plugin prerequisites not met
 ```
 2023-09-16 15:52:36 io.jenkins.tools.pluginmanager.impl.AggregatePluginPrerequisitesNotMetException: Multiple plugin prerequisites not met:

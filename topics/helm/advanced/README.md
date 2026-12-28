@@ -1,4 +1,6 @@
-# Helm advanced
+# Helm beyond the basics
+
+Install Jenkins from a public chart with your own values, and look inside a chart of your own.
 
 | Example | What it shows |
 |---|---|

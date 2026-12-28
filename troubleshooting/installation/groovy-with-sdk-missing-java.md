@@ -1,4 +1,4 @@
-# Groovy
+# Groovy: JAVA_HOME not set and cannot find javac
 - Error `groovy: JAVA_HOME not set and cannot find javac to deduce location, please set JAVA_HOME.`:
 - Try to install the java by running `sdk install java`
 ```

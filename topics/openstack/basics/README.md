@@ -1,4 +1,6 @@
-# Getting started with Openstack
+# Getting started with OpenStack
+
+Install OpenStack on a Kubernetes cluster with the openstack-helm charts.
 
 Deploy openstack on Kubernetes.
 Documentation: https://docs.openstack.org/openstack-helm/latest/install/index.html
