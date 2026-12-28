@@ -282,7 +282,7 @@ We cover a wide range of DevOps topics in our content library, explore them unde
         <td><img height="28" src="https://skillicons.dev/icons?i=openstack" /></td>
         <td>Openstack</td>
         <td><a href="./topics/openstack/">openstack</a></td>
-        <td>📖 <a href="https://docs.openstack.org/2023.2/">View</a></td>
+        <td>📖 <a href="https://docs.openstack.org/">View</a></td>
         <td>✔️ <a href="./topics/openstack/basics/">Explore</a></td>
         <td>🏃 <a href="./topics/openstack/practice/">Explore</a></td>
     </tr>
@@ -327,7 +327,7 @@ We cover a wide range of DevOps topics in our content library, explore them unde
         <td>✔️ <a href="./topics/nginx/practice/">Explore</a></td>
     </tr>
     <tr>
-        <td><img width="32" src="https://www.hashicorp.com/_next/static/media/packer_on-dark.e64eb06d.svg"></td>
+        <td><img width="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/packer/packer-original.svg"></td>
         <td>Packer</td>
         <td><a href="./topics/packer/">packer</a></td>
         <td>📖 <a href="https://www.packer.io/">View</a></td>
@@ -447,7 +447,7 @@ We cover a wide range of DevOps topics in our content library, explore them unde
         <td>🏃 <a href="./topics/grafana/practice/">Explore</a></td>
     </tr>
     <tr>
-        <td><img height="28" src="https://www.hashicorp.com/_next/static/media/vault_on-dark.c43c7e43.svg" /></td>
+        <td><img height="28" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vault/vault-original.svg" /></td>
         <td>Vault</td>
         <td><a href="./topics/vault/">vault</a></td>
         <td>📖 <a href="https://developer.hashicorp.com/vault/docs">View</a></td>
