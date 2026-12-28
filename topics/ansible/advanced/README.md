@@ -7,7 +7,7 @@ Playbooks that read files and host details, a project built from roles, and Ansi
 | [ping-google.yaml](./ping-google.yaml) | The `ping` module. It checks that Ansible can run on the host, it does not send a network ping |
 | [check-stats.yaml](./check-stats.yaml) | Reading files on the host and printing CPU and memory details |
 | [projects/sample_project](./projects/sample_project/) | A playbook split into roles |
-| [with-docker](./with-docker/) | Running the playbooks from a container, without installing Ansible |
+| [with-docker](https://github.com/tungbq/devops-basics/tree/main/topics/ansible/advanced/with-docker) | Running the playbooks from a container, without installing Ansible |
 
 ```bash
 cd topics/ansible/advanced
