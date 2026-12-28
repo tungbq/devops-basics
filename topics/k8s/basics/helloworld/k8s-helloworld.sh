@@ -9,7 +9,7 @@ service_port="8081"
 port_fwd="$local_port:$service_port"
 
 console_log "Cleanup previous run if any"
-./k8s-helloworld-cleanup.sh $port_fwd
+./k8s-helloworld-cleanup.sh
 
 console_log "Welcome to Kubernetes!"
 
