@@ -1,6 +1,6 @@
 site_name: DevOps Basics
 site_url: https://devops.tungbq.dev/
-site_description: Practical and document place for DevOps toolchain — 40+ topics with docs, hands-on scripts, and advanced examples
+site_description: Learn DevOps by doing it. A guided path from one small app to a monitored cluster, break-and-fix labs, and 40+ topics with exercises
 site_author: Tung Leo
 repo_url: https://github.com/tungbq/devops-basics
 repo_name: tungbq/devops-basics
@@ -65,6 +65,7 @@ theme:
 
 hooks:
   - tools/page_metadata.py
+  - tools/learning_path.py
 
 plugins:
   - search:
@@ -134,10 +135,20 @@ extra_css:
 
 extra_javascript:
   - javascripts/extra.js
+  - javascripts/learning-path.js
 
 nav:
   - Home: index.md
-  - Getting Started: getting-started/README.md
+  - Learning path:
+    - Overview: getting-started/README.md
+    - 1. Git: getting-started/01-git.md
+    - 2. Docker: getting-started/02-docker.md
+    - 3. Checks: getting-started/03-checks.md
+    - 4. Pipeline: getting-started/04-pipeline.md
+    - 5. Kubernetes: getting-started/05-kubernetes.md
+    - 6. Release: getting-started/06-release.md
+    - 7. Helm: getting-started/07-helm.md
+    - 8. Monitoring: getting-started/08-monitoring.md
   - Topics:
     - All Topics: topics/index.md
     - CI/CD:

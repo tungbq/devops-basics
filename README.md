@@ -1,49 +1,49 @@
-<h1 align="center"><img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Devops-toolchain.svg" width="500"></h1>
 <h1 align="center">DevOps Basics</h1>
 
-<p align="center">🚀 Practical and document place for DevOps toolchain 💝</p>
-<p align="center">With comprehensive documentation, basic hands-on scripts, advanced examples, and additional resources for a variety of DevOps tools</p>
+<p align="center"><b>Learn DevOps by doing it.</b><br>
+Take one app from your laptop to a monitored cluster. Then repair systems that break the way real ones do.</p>
+
+<p align="center">
+  <a href="./getting-started/README.md"><b>Learning path</b></a> ·
+  <a href="./labs/README.md"><b>Break-and-fix labs</b></a> ·
+  <a href="#devops-topics-"><b>40+ topics</b></a> ·
+  <a href="https://devops.tungbq.dev"><b>Website</b></a>
+</p>
 
 <p align="center">
   <!-- ALL-CONTRIBUTORS-BADGE:START - Do not remove or modify this section -->
   <a href="#contributors-" target="_blank"><img alt="👪 All Contributors: 34" src="https://img.shields.io/badge/all_contributors-34-blue.svg?style=flat-square" /></a>
   <!-- ALL-CONTRIBUTORS-BADGE:END -->
-  <a href="https://img.shields.io/github/last-commit/tungbq/devops-basics/main"><img alt="last commit" src="https://img.shields.io/github/last-commit/tungbq/devops-basics/main" /></a>
-  <a href="https://github.com/tungbq/devops-basics/releases"><img alt="devops-basic release" src="https://img.shields.io/github/release/tungbq/devops-basics.svg" /></a>
+  <a href="https://github.com/tungbq/devops-basics/actions/workflows/practice-tests.yml"><img alt="Exercises tested" src="https://github.com/tungbq/devops-basics/actions/workflows/practice-tests.yml/badge.svg" /></a>
+  <a href="https://github.com/tungbq/devops-basics/releases"><img alt="Latest release" src="https://img.shields.io/github/release/tungbq/devops-basics.svg" /></a>
   <a href="https://github.com/tungbq/devops-basics/stargazers"><img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/tungbq/devops-basics"/></a>
 </p>
 
-## Introduction :wave:
+## Where do you want to start?
 
-You are new to DevOps or want to learn some DevOps tools, or you are already a DevOps engineer, and you are looking for DevOps documents and a place to practice DevOps tools? This repository will assist you in enhancing your DevOps skills and serve as a bookmark for documents related to DevOps. Key features include:
+| You are | Start here |
+| :-- | :-- |
+| New to DevOps | The [learning path](./getting-started/README.md): one app, eight steps, no experience needed |
+| Using some of the tools already | The [labs](./labs/README.md): something is broken, find out why |
+| Looking for one tool | The [topics](#devops-topics-): a short lesson, daily commands, common mistakes, exercises with solutions |
+| Preparing for a job interview | The labs, and the "Mistakes that hurt" part of each lesson |
 
-- **Wide range of topics**: Explore **40+** important DevOps subjects like Docker, Kubernetes, Terraform, Ansible, Cloud services, System Architecture, Monitoring, Security, and more.
-- **Useful resources**: Each topic comes with an overview, official documentation links, cheatsheets, and extra resources to help you learn more.
-- **Hands-On practice**: Get basic examples for each topic so you can try out what you learn.
-- **Break-and-fix labs**: Repair systems that fail in the way real ones do, and let a check tell you whether you did. See the [labs](./labs/).
-- **Advanced examples**: Once you've grasped the basic concepts, exploring advanced examples will further elevate your skills.
-- **Security-first**: DevSecOps topics including Vault, Trivy, Snyk, and SonarQube for secure-by-default pipelines.
+Everything runs on your own computer, free, with no cloud account unless a page says so. The path, the labs and most exercises run automatically every week on a clean machine, so they keep working.
 
-This is the **first** repo of my DevOps trio repositories: [**devops-basics**](https://github.com/tungbq/devops-basics) ↔️ [devops-practice](https://github.com/tungbq/devops-practice) ↔️ [devops-project](https://github.com/tungbq/devops-project), designed to help you learn, practice, and apply DevOps.
+## The learning path
 
+One small app, from the first commit to an alarm when it is down.
 
-## Getting started :rocket:
-
-### What is DevOps?
-
-DevOps combines development (Dev) and operations (Ops) to increase the efficiency, speed, and security of software development and delivery compared to traditional processes. A more nimble software development lifecycle results in a competitive advantage for businesses and their customers (source: GitLab)
-
-For a deeper understanding, please refer to the definition from the big company:
-
-- From AWS: [What is DevOps?](https://aws.amazon.com/devops/what-is-devops/)
-- From GitLab: [What is DevOps?](https://about.gitlab.com/topics/devops/)
-- From Microsoft: [What is DevOps?](https://learn.microsoft.com/en-us/devops/what-is-devops)
-- From Atlassian: [What is DevOps?](https://www.atlassian.com/devops)
-
-### Roadmap
-
-- ➡️ [roadmap.sh/devops](https://roadmap.sh/devops)
-- ➡️ [DevOps toolchain](https://en.wikipedia.org/wiki/DevOps_toolchain)
+| Step | What you do |
+| :-- | :-- |
+| [1. Git](./getting-started/01-git.md) | Write the app, test it, and undo a mistake |
+| [2. Docker](./getting-started/02-docker.md) | Pack the app so it runs the same everywhere |
+| [3. Checks](./getting-started/03-checks.md) | Catch a bug and an unsafe package with one command |
+| [4. Pipeline](./getting-started/04-pipeline.md) | Let GitHub run the checks on every change |
+| [5. Kubernetes](./getting-started/05-kubernetes.md) | Run two copies, kill one, and watch it come back |
+| [6. Release](./getting-started/06-release.md) | Release while people visit, then survive a bad release |
+| [7. Helm](./getting-started/07-helm.md) | Create a test and a live environment from one template |
+| [8. Monitoring](./getting-started/08-monitoring.md) | Count visits, stop the app, and see the alarm |
 
 ## The DevOps map :world_map:
 
@@ -106,7 +106,7 @@ Something is broken. Find out why, repair it, and let a check tell you whether y
 
 ## DevOps topics 🔥
 
-We cover a wide range of DevOps topics in our content library, explore them under [**topics**](./topics/). You can also refer to [**roadmap.sh/devops**](https://roadmap.sh/devops) to see where each topic fits in the toolchain
+All topics are in the folder [**topics**](./topics/). The most used ones start with a lesson you can run: [Git](./topics/git/), [Docker](./topics/docker/), [GitHub Actions](./topics/github-action/), [Terraform](./topics/terraform/), [Ansible](./topics/ansible/), [Kubernetes](./topics/k8s/), [Helm](./topics/helm/) and [Prometheus](./topics/prometheus/).
 
 <table>
     <tr>

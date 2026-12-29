@@ -11,6 +11,7 @@ on:
       - 'requirements-docs.txt'
       - 'tools/*docs*'
       - 'tools/*page*'
+      - 'tools/*path*'
       - '.github/workflows/check-docs.yml'
 
 permissions:

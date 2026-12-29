@@ -41,6 +41,9 @@ These are planned or in-progress based on community demand and industry relevanc
 - [x] At least 5 exercises with solutions for most topics
 - [x] Exercises run automatically every week, so they keep working
 - [x] [Break-and-fix labs](./labs/README.md): something is broken, find out why and repair it
+- [x] [Learning path](./getting-started/README.md): one app, from the first commit to monitoring
+- [x] Lessons you can run for the eight most used topics
+- [ ] The same kind of lesson for the other topics
 - [ ] Comparison guides: Docker and Podman, Terraform and OpenTofu, Argo CD and Flux
 - [ ] More runnable `advanced/` examples for topics that only have `basics/`
 

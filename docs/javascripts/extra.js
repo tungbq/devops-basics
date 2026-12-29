@@ -3,6 +3,8 @@
 (function () {
   "use strict";
 
+  if (!document.getElementById("gh-stars")) return;
+
   fetch("https://api.github.com/repos/tungbq/devops-basics", {
     headers: { Accept: "application/vnd.github.v3+json" },
   })
@@ -11,10 +13,8 @@
       var count = data.stargazers_count;
       if (!count) return;
       var text = count >= 1000 ? (count / 1000).toFixed(1).replace(/\.0$/, "") + "k" : String(count);
-      ["gh-stars", "hero-stars"].forEach(function (id) {
-        var element = document.getElementById(id);
-        if (element) element.textContent = text;
-      });
+      var element = document.getElementById("gh-stars");
+      if (element) element.textContent = text;
     })
     .catch(function () {});
 })();

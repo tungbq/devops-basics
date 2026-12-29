@@ -1,57 +1,40 @@
-<!-- Given that we're focusing on a topic named 'YOUR_TOPIC' -->
-
 # YOUR_TOPIC
 
-## 1. What is YOUR_TOPIC?
+One or two sentences: which problem does it solve, and for whom?
 
-### Overview
+<!-- Look at topics/docker/README.md for a finished example. Write short sentences and simple words. Many readers are not native speakers. -->
 
-- Describe YOUR_TOPIC.
+<!-- Add the line "tested" as a comment here, as in the Docker page. Then every ```bash block below runs automatically each week. Use ```sh for commands that only show the idea. -->
 
-### YOUR_TOPIC Architecture (Nice to have)
+## In short
 
-- Include an architecture diagram for deeper understanding.
+How does it work? What was painful before? Add a small Mermaid diagram, and a table with the five to seven words a beginner must know.
 
-### Official website documentation of YOUR_TOPIC
+| Word | Meaning |
+| :-- | :-- |
+| **Word** | Meaning |
 
-- Provide a link to the official documentation for YOUR_TOPIC.
+## Try it
 
-## 2. Prerequisites (Optional)
+The smallest example that shows the main idea, in a few minutes, on the reader's own computer. Say what is needed, show the output, and clean up at the end.
 
-- Highlight any essential prerequisites necessary for understanding YOUR_TOPIC.
-- For instance, in the context of Kubernetes, prior knowledge of Docker might be required for comprehending containerization technology.
+## Commands for every day
 
-## 3. Installation
+Five to ten commands with a short comment.
 
-### How to install YOUR_TOPIC?
+## Mistakes that hurt
 
-- Share installation steps or provide a link to detailed installation documentation.
-- Consider including instructions for both local and production environments.
+| Mistake | What happens | Better |
+| :-- | :-- | :-- |
+| What people do | What goes wrong at work | What to do |
 
-## 4. Basics of YOUR_TOPIC
+## Is YOUR_TOPIC the right tool?
 
-### Getting started with YOUR_TOPIC
+When is something else better? Be honest.
 
-- To get started visit **topics/<YOUR_TOPIC>/basic**
-  (Checkout the [TOPIC_STRUCTURE.md](./TOPIC_STRUCTURE.md) to create the topic directory structure)
+## Learn more
 
-<!-- Direct users to official getting started documentation or offer a simple 'basic' example. -->
-
-## 5. Beyond the Basics
-
-### Exploring Advanced Examples
-
-- To get more advanced examples/hands on visit **topics/<YOUR_TOPIC>/advanced**
-  (Checkout the [TOPIC_STRUCTURE.md](./TOPIC_STRUCTURE.md) to create the topic directory structure)
-
-- Link to official advanced examples (if any)
-
-## 6. More...
-
-### Cheatsheet (Nice to have)
-
-- Offer an official cheatsheet link or create one for quick reference to features and functionalities.
-
-### Recommended Books
-
-- Suggest quality reads related to YOUR_TOPIC for further learning and understanding.
+- **Exercises with solutions:** link to `./practice/README.md`
+- **More examples:** links to `./basics/` and `./advanced/`
+- **Official:** the two or three best pages of the official documentation
+- **Book:** title, author, publisher

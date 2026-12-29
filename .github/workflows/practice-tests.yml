@@ -1,10 +1,12 @@
 name: Practice Tests
 
-# Runs the exercises on the practice pages so they do not go out of date unnoticed.
+# Runs the learning path, the lessons and the exercises so they do not go out of date unnoticed.
 on:
   pull_request:
     paths:
+      - "topics/*/README.md"
       - "topics/*/practice/README.md"
+      - "getting-started/*.md"
       - "tools/run-practice.py"
       - ".github/workflows/practice-tests.yml"
   workflow_dispatch:
