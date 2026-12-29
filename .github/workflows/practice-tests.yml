@@ -64,6 +64,12 @@ jobs:
         if: matrix.topic == 'packer'
         uses: hashicorp/setup-packer@v3.4.0
 
+      - name: Install Terraform
+        if: matrix.topic == 'terraform'
+        uses: hashicorp/setup-terraform@v4
+        with:
+          terraform_wrapper: false
+
       - name: Create a throwaway cluster
         if: matrix.cluster
         run: kind create cluster --wait 120s
