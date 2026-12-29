@@ -1,10 +1,9 @@
 ---
 template: home.html
-title: Practical handbook for DevOps engineers
+title: Learn DevOps by doing it, free
 description: >
-  40+ DevOps topics with hands-on scripts, official documentation links,
-  and curated resources. Docker, Kubernetes, Terraform, Ansible, AWS,
-  Azure, GCP, and more.
+  Take one app from your laptop to a monitored Kubernetes cluster in eight steps,
+  repair broken systems, and look up 40+ DevOps tools. Free and open source.
 hide:
   - navigation
   - toc
